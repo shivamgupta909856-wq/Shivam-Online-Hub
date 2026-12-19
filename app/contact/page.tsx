@@ -93,10 +93,10 @@ ${message}`;
 
             <div>
               <span>EMAIL</span>
-              <h3>Shivam Online Hub</h3>
+              <h3>shivamonlinehubofficial@gmail.com</h3>
 
               <a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=shivamgupta909856@gmail.com"
+  href="mailto:shivamonlinehubofficial@gmail.com"
   target="_blank"
   rel="noopener noreferrer"
 >
@@ -115,8 +115,8 @@ ${message}`;
               <h3>Shivam Online Hub</h3>
 
               <p>
-                Gram Post Pondi Tilwari,
-                Tahsil Majhauli,
+                Gram Post Pondi,
+                Block Majhauli,
                 District Sidhi,
                 Madhya Pradesh
               </p>
