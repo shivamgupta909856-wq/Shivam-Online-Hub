@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "./components/Navbar";
-import TechBackground from "./components/TechBackground";
 import Footer from "./components/Footer";
 import LoadingScreen from "./components/LoadingScreen";
 export const metadata: Metadata = {
@@ -72,7 +71,6 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <LoadingScreen />
-        <TechBackground />
         <Navbar />
 
         <main className="site-content">{children}</main>
