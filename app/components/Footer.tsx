@@ -141,6 +141,20 @@ export default function Footer() {
             </p>
           </div>
 
+          <div className="footer-contact-item">
+            <span>📧</span>
+            <p>
+              <a href="mailto:shivamonlinehubofficial@gmail.com">shivamonlinehubofficial@gmail.com</a>
+            </p>
+          </div>
+
+          <div className="footer-contact-item">
+            <span>📞</span>
+            <p>
+              <a href="tel:+919098569757">+91 90985 69757</a>
+            </p>
+          </div>
+
           <Link
             href="/contact"
             className="footer-main-button"
