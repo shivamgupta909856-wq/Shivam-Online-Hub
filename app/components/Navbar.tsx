@@ -30,7 +30,7 @@ export default function Navbar() {
               Shivam <span>Online Hub</span>
             </strong>
 
-            <small>Jan Suvidha Kendra</small>
+            <small>Digital Service Center</small>
           </div>
         </Link>
 
@@ -60,7 +60,7 @@ export default function Navbar() {
             menuOpen ? "active" : ""
           }`}
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation menu"
+          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={menuOpen}
         >
           <span />
@@ -77,19 +77,19 @@ export default function Navbar() {
         }`}
       >
         <Link href="/" onClick={closeMenu}>
-          🏠 Home
+          Home
         </Link>
 
         <Link href="/services" onClick={closeMenu}>
-          ⚡ Services
+          Services
         </Link>
 
         <Link href="/about" onClick={closeMenu}>
-          ℹ️ About
+          About
         </Link>
 
         <Link href="/contact" onClick={closeMenu}>
-          📞 Contact
+          Contact
         </Link>
       </div>
     </nav>

@@ -61,7 +61,7 @@ export default function AboutPage() {
               href="/services"
               className="about-primary-btn"
             >
-              Hamari Services →
+              Our Services →
             </Link>
 
             <Link
@@ -93,9 +93,7 @@ export default function AboutPage() {
           </h2>
 
           <p>
-            Meri education journey ne mujhe technical
-            knowledge ke saath digital field mein kaam
-            karne ka confidence diya.
+            My education has strengthened my technical knowledge and confidence in the digital services field.
           </p>
 
         </div>
@@ -207,10 +205,7 @@ export default function AboutPage() {
           </h2>
 
           <p>
-            Shivam Online Hub ek Jan Suvidha Kendra hai
-            jahan customers ko different online,
-            digital aur government services ki
-            assistance ek hi jagah milti hai.
+            Shivam Online Hub is a digital service center where customers can access assistance with online applications, digital tasks, and government services in one place.
           </p>
 
         </div>
@@ -229,9 +224,7 @@ export default function AboutPage() {
             </h3>
 
             <p>
-              Online aur digital kaam ko easy banane
-              ke liye different services ki assistance
-              provide ki jaati hai.
+              We provide practical assistance to make online and digital tasks easier.
             </p>
 
           </div>
@@ -248,9 +241,7 @@ export default function AboutPage() {
             </h3>
 
             <p>
-              Customer ko unke kaam se related
-              sahi information aur simple guidance
-              dene ka poora effort kiya jata hai.
+              We aim to provide clear information and helpful guidance for every service.
             </p>
 
           </div>
@@ -267,9 +258,7 @@ export default function AboutPage() {
             </h3>
 
             <p>
-              Hamara aim hai ki kaam ko reasonable
-              aur kam charges mein complete karne
-              ki koshish ki jaye.
+              We strive to make our services accessible with reasonable charges.
             </p>
 
           </div>
@@ -304,13 +293,11 @@ export default function AboutPage() {
             </span>
 
             <h3>
-              Sabhi Services Ek Jagah
+              Multiple Services in One Place
             </h3>
 
             <p>
-              Different online kaam ke liye
-              alag-alag jagah jaane ki zarurat
-              kam hoti hai.
+              Access assistance for different online tasks in one convenient place.
             </p>
 
           </div>
@@ -323,13 +310,11 @@ export default function AboutPage() {
             </span>
 
             <h3>
-              Sahi Information
+              Clear Information
             </h3>
 
             <p>
-              Customer ko unke kaam se related
-              useful aur clear information dene
-              ki koshish ki jaati hai.
+              We work to provide useful, clear, and relevant information.
             </p>
 
           </div>
@@ -472,7 +457,7 @@ export default function AboutPage() {
           </strong>
 
           <span>
-            Jan Suvidha Kendra
+            Digital Service Center
           </span>
 
         </div>

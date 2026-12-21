@@ -44,8 +44,7 @@ ${message}`;
         </h1>
 
         <p>
-          किसी भी online service, form या digital काम के लिए
-          Shivam Online Hub से संपर्क करें।
+          Contact Shivam Online Hub for assistance with online services, application forms, and digital tasks.
         </p>
       </section>
 
@@ -93,10 +92,10 @@ ${message}`;
 
             <div>
               <span>EMAIL</span>
-              <h3>Shivam Online Hub</h3>
+              <h3>shivamonlinehubofficial@gmail.com</h3>
 
               <a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=shivamgupta909856@gmail.com"
+  href="mailto:shivamonlinehubofficial@gmail.com"
   target="_blank"
   rel="noopener noreferrer"
 >
@@ -115,8 +114,8 @@ ${message}`;
               <h3>Shivam Online Hub</h3>
 
               <p>
-                Gram Post Pondi Tilwari,
-                Tahsil Majhauli,
+                Gram Post Pondi,
+                Block Majhauli,
                 District Sidhi,
                 Madhya Pradesh
               </p>
@@ -137,8 +136,7 @@ ${message}`;
             </h2>
 
             <p>
-              नीचे details भरें और WhatsApp के माध्यम से
-              हमें message भेजें।
+              Complete the details below and send your message to us through WhatsApp.
             </p>
           </div>
 
@@ -184,7 +182,7 @@ ${message}`;
                 id="message"
                 name="message"
                 rows={5}
-                placeholder="आपको किस service की जरूरत है?"
+                placeholder="Tell us which service you need."
                 required
               />
             </div>
@@ -211,12 +209,12 @@ ${message}`;
           <span>SHIVAM ONLINE HUB</span>
 
           <h2>
-            आपका digital काम,
-            <strong> आसान समाधान।</strong>
+            Your digital tasks,
+            <strong> made easier.</strong>
           </h2>
 
           <p>
-            आज ही हमसे संपर्क करें।
+            Get in touch with us today.
           </p>
         </div>
 
@@ -235,7 +233,7 @@ ${message}`;
 
         <div>
           <strong>Shivam Online Hub</strong>
-          <small>Jan Suvidha Kendra</small>
+          <small>Digital Service Center</small>
         </div>
 
         <span>

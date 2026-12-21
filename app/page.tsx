@@ -147,47 +147,6 @@ export default function Home() {
         </div>
 
 
-        {/* HERO VISUAL */}
-        <div className="hero-visual">
-
-          <div className="floating-card card-one">
-            🪪
-            <div>
-              <strong>Aadhaar</strong>
-              <small>Digital Services</small>
-            </div>
-          </div>
-
-          <div className="floating-card card-two">
-            📄
-            <div>
-              <strong>Online Forms</strong>
-              <small>Fast & Easy</small>
-            </div>
-          </div>
-
-          <div className="floating-card card-three">
-            💻
-            <div>
-              <strong>Digital Hub</strong>
-              <small>Smart Solutions</small>
-            </div>
-          </div>
-
-          <div className="hero-orb">
-
-            <div className="orb-inner">
-
-              <img
-                src="/logo2.png"
-                alt="Shivam Online Hub"
-              />
-
-            </div>
-
-          </div>
-
-        </div>
 
       </section>
 
@@ -213,7 +172,7 @@ export default function Home() {
     lineHeight: "1.6",
   }}
   >
-      सभी जरूरी online और digital services एक ही जगह।
+      Essential online and digital services, conveniently available in one place.
           </p>
 
         </div>

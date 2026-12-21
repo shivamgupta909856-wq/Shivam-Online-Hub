@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "./components/Navbar";
-import TechBackground from "./components/TechBackground";
 import Footer from "./components/Footer";
 import LoadingScreen from "./components/LoadingScreen";
+import ScrollAnimations from "./components/ScrollAnimations";
 export const metadata: Metadata = {
   metadataBase: new URL("https://shivam-online-hub-gdxf.vercel.app"),
 
   title: {
-    default: "Shivam Online Hub | Jan Suvidha Kendra",
+    default: "Shivam Online Hub | Digital Service Center",
     template: "%s | Shivam Online Hub",
   },
 
   description:
-    "Shivam Online Hub is a Jan Suvidha Kendra providing online forms, government services, Aadhaar, PAN Card, E-Shram Card, bill payment, railway and digital services.",
+    "Shivam Online Hub is a digital service center providing online form assistance, government services, Aadhaar and PAN support, bill payments, railway services, and digital solutions.",
 
   verification: {
     google: "2Gdut-7inDJRBA0g52ITW37yVUltkvj7E8LQzGha-U8",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   keywords: [
     "Shivam Online Hub",
     "Shivam Online Hub Jan Suvidha Kendra",
-    "Jan Suvidha Kendra",
+    "Digital Service Center",
     "CSC Center",
     "Online Services",
     "Government Services",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    title: "Shivam Online Hub | Jan Suvidha Kendra",
+    title: "Shivam Online Hub | Digital Service Center",
     description:
       "Shivam Online Hub - Online forms, government services, Aadhaar, PAN Card, E-Shram Card, bill payment and digital services.",
     url: "https://shivam-online-hub-gdxf.vercel.app",
@@ -72,7 +72,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <LoadingScreen />
-        <TechBackground />
+        <ScrollAnimations />
         <Navbar />
 
         <main className="site-content">{children}</main>

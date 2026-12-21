@@ -40,7 +40,7 @@ export default function LoadingScreen() {
 
         <h1>Shivam Online Hub</h1>
 
-        <p>JAN SUVIDHA KENDRA</p>
+        <p>DIGITAL SERVICE CENTER</p>
 
         <div className="loading-line">
           <span></span>

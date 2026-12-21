@@ -21,14 +21,12 @@ export default function Footer() {
 
             <div>
               <h3>Shivam Online Hub</h3>
-              <span>Jan Suvidha Kendra</span>
+              <span>Digital Service Center</span>
             </div>
           </div>
 
           <p className="footer-description">
-            Online forms, government services, Aadhaar,
-            PAN Card, digital services aur online solutions
-            ke liye ek trusted destination.
+            A trusted destination for online forms, government services, identity services, and convenient digital solutions.
           </p>
 
           {/* SOCIAL MEDIA */}
@@ -129,7 +127,7 @@ export default function Footer() {
             <span>📍</span>
             <p>
               Shivam Online Hub<br />
-              Jan Suvidha Kendra
+              Digital Service Center
             </p>
           </div>
 
@@ -138,6 +136,20 @@ export default function Footer() {
             <p>
               Online Service &<br />
               Digital Support
+            </p>
+          </div>
+
+          <div className="footer-contact-item">
+            <span>📧</span>
+            <p>
+              <a href="mailto:shivamonlinehubofficial@gmail.com">shivamonlinehubofficial@gmail.com</a>
+            </p>
+          </div>
+
+          <div className="footer-contact-item">
+            <span>📞</span>
+            <p>
+              <a href="tel:+919098569757">+91 90985 69757</a>
             </p>
           </div>
 
