@@ -1,326 +1,80 @@
-"use client";
-
 import Link from "next/link";
-import { useEffect, useState } from "react";
 import UpdatesSection from "@/components/UpdatesSection";
 
 const services = [
-  {
-    icon: "🪪",
-    title: "Aadhaar Services",
-    text: "Aadhaar related online services and assistance.",
-  },
-  {
-    icon: "💳",
-    title: "PAN Card",
-    text: "New PAN application, correction and related services.",
-  },
-  {
-    icon: "📄",
-    title: "Online Forms",
-    text: "Admission, vacancy, scholarship and other online forms.",
-  },
-  {
-    icon: "🏠",
-    title: "Government Services",
-    text: "Online assistance for various government services.",
-  },
-  {
-    icon: "🚆",
-    title: "Railway Services",
-    text: "Railway ticket and other online travel assistance.",
-  },
-  {
-    icon: "💡",
-    title: "Bill Payment",
-    text: "Convenient online bill payment assistance.",
-  },
-  {
-    icon: "👷",
-    title: "E-Shram Card",
-    text: "E-Shram Card registration and related online assistance.",
-  },
-  {
-    icon: "💚",
-    title: "Ayushman Card",
-    text: "Ayushman Card application and related assistance.",
-  },
-  {
-    icon: "🌾",
-    title: "PM Kisan",
-    text: "PM Kisan related online services and assistance.",
-  },
-  {
-    icon: "🏢",
-    title: "Udyam Registration",
-    text: "Online Udyam Registration and MSME related assistance.",
-  },
-  {
-    icon: "📑",
-    title: "Income Certificate",
-    text: "Online income certificate application assistance.",
-  },
-  {
-    icon: "📜",
-    title: "Caste Certificate",
-    text: "Online caste certificate application assistance.",
-  },
-  {
-    icon: "👨‍👩‍👧‍👦",
-    title: "Samagra ID",
-    text: "Samagra ID registration, correction and related services.",
-  },
-  {
-    icon: "🏦",
-    title: "Bank Account Services",
-    text: "Online banking assistance and account related services.",
-  },
+  { number: "01", title: "Aadhaar Services", text: "Application support, updates and essential Aadhaar-related assistance.", href: "/services/aadhaar" },
+  { number: "02", title: "PAN Card Services", text: "New PAN applications, corrections and documentation guidance.", href: "/services/pan-card" },
+  { number: "03", title: "Online Applications", text: "Admission, recruitment, scholarship and examination applications.", href: "/services/online-form" },
+  { number: "04", title: "Government Services", text: "Help with public services, schemes and essential certificates.", href: "/services/government" },
+  { number: "05", title: "Education Services", text: "Student forms, admissions, examinations and scholarship support.", href: "/services/education" },
+  { number: "06", title: "Job & Vacancy Forms", text: "Application assistance for government and private opportunities.", href: "/services/job-vacancy" },
+  { number: "07", title: "Railway Services", text: "Convenient assistance with railway and travel-related services.", href: "/services/railway" },
+  { number: "08", title: "Digital & Print", text: "Document preparation, printing, scanning and digital assistance.", href: "/services/digital-print" },
 ];
 
 export default function Home() {
-  const [visible, setVisible] = useState(false);
-
-  useEffect(() => {
-    setVisible(true);
-  }, []);
-
   return (
-    <main className={`home-page ${visible ? "home-loaded" : ""}`}>
-
-      {/* HERO */}
-      <section className="hero-section">
-
-        <div className="hero-content">
-
-          <div className="hero-badge hero-animate">
-            ⚡ DIGITAL SERVICES • ONLINE SOLUTIONS
-          </div>
-
-          <h1 className="hero-title-animate">
-            Welcome to{" "}
-            <span>Shivam Online Hub</span>
-          </h1>
-
-          <p className="hero-text hero-text-animate">
-            Your trusted <strong>Jan Suvidha Kendra</strong> for
-            online forms, government services, digital solutions
-            and much more.
-          </p>
-
-          <div className="hero-buttons hero-buttons-animate">
-
-            <Link
-              href="/services"
-              className="primary-btn"
-            >
-              Explore Services →
-            </Link>
-
-            <Link
-              href="/contact"
-              className="secondary-btn"
-            >
-              Contact Us
-            </Link>
-
-          </div>
-
-          <div className="hero-stats hero-stats-animate">
-
-            <div>
-              <strong>50+</strong>
-              <span>Services</span>
+    <main className="home-page premium-home">
+      <section className="premium-hero">
+        <div className="premium-hero-inner">
+          <div className="premium-hero-copy">
+            <div className="eyebrow"><span /> YOUR LOCAL DIGITAL SERVICE PARTNER</div>
+            <h1>Essential services.<br /><em>Made simple.</em></h1>
+            <p className="premium-hero-description">Reliable assistance for online applications, government services and everyday digital needs — all in one place.</p>
+            <div className="premium-hero-actions">
+              <Link href="/services" className="premium-button premium-button-dark">Explore our services <span>↗</span></Link>
+              <Link href="/contact" className="premium-text-link">Speak with our team <span>→</span></Link>
             </div>
-
-            <div>
-              <strong>1000+</strong>
-              <span>Applications</span>
+            <div className="premium-proof">
+              <div><strong>50<span>+</span></strong><small>Services supported</small></div>
+              <i />
+              <div><strong>1,000<span>+</span></strong><small>Applications assisted</small></div>
+              <i />
+              <div><strong>Local</strong><small>Friendly support</small></div>
             </div>
-
-            <div>
-              <strong>24/7</strong>
-              <span>Digital Support</span>
-            </div>
-
           </div>
-
+          <div className="premium-hero-panel">
+            <div className="hero-panel-top"><span>SHIVAM ONLINE HUB</span><span>EST. &nbsp; DIGITAL SERVICES</span></div>
+            <div className="hero-panel-mark">S<span>.</span></div>
+            <div className="hero-panel-rule" />
+            <h2>Your trusted<br />Jan Suvidha Kendra.</h2>
+            <p>One destination for everyday digital needs.</p>
+            <div className="hero-panel-bottom"><span>SIDHI · MADHYA PRADESH</span><span>01 / 03</span></div>
+          </div>
         </div>
-
-
-
+        <div className="premium-hero-foot"><span>PERSONAL ASSISTANCE</span><span>TRANSPARENT PROCESS</span><span>COMMUNITY FIRST</span></div>
       </section>
 
-<UpdatesSection />
-      {/* SERVICES */}
-      <section className="home-services">
+      <UpdatesSection />
 
-        <div className="section-heading home-section-reveal">
-
-          <span>WHAT WE OFFER</span>
-
-          <h2>
-            Our <strong>Popular Services</strong>
-          </h2>
-
-          <p
-             style={{
-    letterSpacing: "normal",
-    wordSpacing: "normal",
-    whiteSpace: "normal",
-    maxWidth: "600px",
-    margin: "10px auto 0",
-    lineHeight: "1.6",
-  }}
-  >
-      Essential online and digital services, conveniently available in one place.
-          </p>
-
+      <section className="premium-services-section">
+        <div className="premium-section-head">
+          <div><div className="eyebrow"><span /> WHAT WE CAN HELP WITH</div><h2>Services built around<br /><em>your everyday needs.</em></h2></div>
+          <p>From essential identity services to online applications, get dependable assistance without the confusion.</p>
         </div>
-
-
-        <div className="home-service-grid">
-
-          {services.map((service, index) => (
-
-            <div
-              className="home-service-card service-scroll-card"
-              key={service.title}
-              style={{
-                animationDelay: `${index * 100}ms`,
-              }}
-            >
-
-              <div className="service-icon">
-                {service.icon}
-              </div>
-
+        <div className="premium-service-grid">
+          {services.map((service) => (
+            <Link href={service.href} className="premium-service-card" key={service.number}>
+              <div className="premium-card-top"><span>{service.number}</span><span className="premium-card-arrow">↗</span></div>
               <h3>{service.title}</h3>
-
               <p>{service.text}</p>
-
-              <Link href="/services">
-                Learn More →
-              </Link>
-
-            </div>
-
+              <span className="premium-card-bottom">EXPLORE SERVICE <b>→</b></span>
+            </Link>
           ))}
-
         </div>
-
-
-        <div className="services-button home-section-reveal">
-
-          <Link
-            href="/services"
-            className="primary-btn"
-          >
-            View All Services →
-          </Link>
-
-        </div>
-
+        <div className="premium-centered-action"><Link href="/services" className="premium-button premium-button-outline">View all services <span>↗</span></Link></div>
       </section>
 
-
-      {/* WHY US */}
-      <section className="why-home">
-
-        <div className="section-heading home-section-reveal">
-
-          <span>WHY SHIVAM ONLINE HUB</span>
-
-          <h2>
-            Simple. Fast. <strong>Reliable.</strong>
-          </h2>
-
+      <section className="premium-trust-section">
+        <div className="premium-trust-intro"><div className="eyebrow"><span /> THE SHIVAM STANDARD</div><h2>Good service starts<br />with <em>trust.</em></h2><p>We make digital processes easier to understand and simpler to complete, with helpful local assistance at every step.</p><Link href="/about" className="premium-text-link">Get to know us <span>→</span></Link></div>
+        <div className="premium-trust-list">
+          <article><span>01</span><div><h3>Clear guidance</h3><p>Understand the process, documents and next steps before you apply.</p></div></article>
+          <article><span>02</span><div><h3>Personal assistance</h3><p>Get approachable support for forms and digital service requirements.</p></div></article>
+          <article><span>03</span><div><h3>Convenient access</h3><p>Multiple essential services available through one local service point.</p></div></article>
         </div>
-
-
-        <div className="why-home-grid">
-
-          <div
-            className="why-home-card why-card-animate"
-            style={{ animationDelay: "0ms" }}
-          >
-
-            <div>⚡</div>
-
-            <h3>Fast Service</h3>
-
-            <p>
-              Online applications और digital काम
-              को आसान और fast बनाने की कोशिश।
-            </p>
-
-          </div>
-
-
-          <div
-            className="why-home-card why-card-animate"
-            style={{ animationDelay: "150ms" }}
-          >
-
-            <div>🔒</div>
-
-            <h3>Secure Process</h3>
-
-            <p>
-              आपके documents और information को
-              जिम्मेदारी के साथ handle किया जाता है।
-            </p>
-
-          </div>
-
-
-          <div
-            className="why-home-card why-card-animate"
-            style={{ animationDelay: "300ms" }}
-          >
-
-            <div>🤝</div>
-
-            <h3>Trusted Support</h3>
-
-            <p>
-              किसी भी online service में सहायता के
-              लिए आसान और friendly support।
-            </p>
-
-          </div>
-
-        </div>
-
       </section>
 
-
-      {/* CTA */}
-      <section className="home-cta home-cta-animate">
-
-        <div>
-
-          <span>NEED ONLINE SERVICE?</span>
-
-          <h2>
-            हम आपके online काम को
-            <strong> आसान बनाते हैं।</strong>
-          </h2>
-
-          <p>
-            आज ही Shivam Online Hub से संपर्क करें।
-          </p>
-
-        </div>
-
-        <Link
-          href="/contact"
-          className="primary-btn"
-        >
-          Get In Touch →
-        </Link>
-
-      </section>
-
+      <section className="premium-cta-section"><div><div className="eyebrow"><span /> HERE TO MAKE IT EASIER</div><h2>Have a task in mind?<br /><em>Let’s get it done.</em></h2><p>Tell us what you need help with. Our team is ready to guide you.</p></div><Link href="/contact" className="premium-button premium-button-light">Contact Shivam Online Hub <span>↗</span></Link></section>
     </main>
   );
 }
