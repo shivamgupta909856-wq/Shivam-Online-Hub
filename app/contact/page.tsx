@@ -3,247 +3,67 @@
 import Link from "next/link";
 import { FormEvent } from "react";
 
+const email = "shivamonlinehubofficial@gmail.com";
+const phone = "919098569757";
+
 export default function ContactPage() {
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-
-    const form = e.currentTarget;
-    const name = (form.elements.namedItem("name") as HTMLInputElement).value;
-    const phone = (form.elements.namedItem("phone") as HTMLInputElement).value;
-    const message = (
-      form.elements.namedItem("message") as HTMLTextAreaElement
-    ).value;
-
-    const whatsappMessage = `Hello Shivam Online Hub,
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    const name = String(data.get("name") || "");
+    const mobile = String(data.get("phone") || "");
+    const service = String(data.get("service") || "General enquiry");
+    const message = String(data.get("message") || "");
+    const body = `Hello Shivam Online Hub,
 
 Name: ${name}
-Mobile: ${phone}
+Mobile: ${mobile}
+Service: ${service}
 
-Service / Message:
+Message:
 ${message}`;
-
-    window.open(
-      `https://wa.me/919098569757?text=${encodeURIComponent(
-        whatsappMessage
-      )}`,
-      "_blank"
-    );
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(body)}`, "_blank", "noopener,noreferrer");
   };
 
   return (
-    <main className="contact-page">
-
-      {/* HERO */}
-      <section className="contact-hero">
-        <div className="contact-badge">
-          💬 GET IN TOUCH
-        </div>
-
-        <h1>
-          Contact <span>Us</span>
-        </h1>
-
-        <p>
-          किसी भी online service, form या digital काम के लिए
-          Shivam Online Hub से संपर्क करें।
-        </p>
+    <main className="business-page contact-page-v2">
+      <section className="inner-page-hero">
+        <div className="eyebrow"><span /> WE’RE HERE TO HELP</div>
+        <h1>Let’s make it <em>happen.</em></h1>
+        <p>Have a question about a service or application? Reach out and get clear, friendly assistance.</p>
+        <div className="page-breadcrumb"><Link href="/">Home</Link><span>/</span>Contact</div>
       </section>
 
-
-      {/* CONTACT CONTENT */}
-      <section className="contact-container">
-
-        {/* LEFT */}
-        <div className="contact-info">
-
-          <div className="contact-info-card">
-            <div className="contact-icon">📞</div>
-
-            <div>
-              <span>CALL US</span>
-              <h3>9098569757</h3>
-
-              <a href="tel:9098569757">
-                Call Now →
-              </a>
-            </div>
-          </div>
-
-
-          <div className="contact-info-card">
-            <div className="contact-icon">💬</div>
-
-            <div>
-              <span>WHATSAPP</span>
-              <h3>Chat With Us</h3>
-
-              <a
-                href="https://wa.me/919098569757"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                WhatsApp Now →
-              </a>
-            </div>
-          </div>
-
-
-          <div className="contact-info-card">
-            <div className="contact-icon">📧</div>
-
-            <div>
-              <span>EMAIL</span>
-              <h3>Shivam Online Hub</h3>
-
-              <a
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=shivamgupta909856@gmail.com"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Send Email →
-</a>
-            </div>
-          </div>
-
-
-          <div className="contact-info-card">
-            <div className="contact-icon">📍</div>
-
-            <div>
-              <span>OUR LOCATION</span>
-
-              <h3>Shivam Online Hub</h3>
-
-              <p>
-                Gram Post Pondi Tilwari,
-                Tahsil Majhauli,
-                District Sidhi,
-                Madhya Pradesh
-              </p>
-            </div>
-          </div>
-
+      <section className="contact-layout section-wrap">
+        <div className="contact-details-column reveal-on-scroll">
+          <span className="section-kicker">GET IN TOUCH</span>
+          <h2>Talk to a real<br /><em>person.</em></h2>
+          <p className="contact-intro">Choose the easiest way to reach Shivam Online Hub. We’ll guide you towards the right service.</p>
+          <a className="contact-detail-card" href="tel:+919098569757"><span className="contact-detail-icon">↗</span><span><small>CALL US</small><strong>+91 90985 69757</strong><em>Speak with us directly</em></span></a>
+          <a className="contact-detail-card" href="https://wa.me/919098569757" target="_blank" rel="noreferrer"><span className="contact-detail-icon">◉</span><span><small>WHATSAPP</small><strong>Start a conversation</strong><em>Send your service enquiry</em></span></a>
+          <a className="contact-detail-card" href={`mailto:${email}`}><span className="contact-detail-icon">✉</span><span><small>EMAIL</small><strong>{email}</strong><em>Write to our team</em></span></a>
+          <a className="contact-detail-card" href="https://www.google.com/maps/search/?api=1&query=Gram+Post+Pondi+Block+Majhauli+District+Sidhi+Madhya+Pradesh" target="_blank" rel="noreferrer"><span className="contact-detail-icon">⌖</span><span><small>VISIT / FIND US</small><strong>Gram Post Pondi</strong><em>Block Majhauli, District Sidhi, Madhya Pradesh · Open map ↗</em></span></a>
         </div>
 
-
-        {/* FORM */}
-        <div className="contact-form-card">
-
-          <div className="form-heading">
-            <span>SEND A MESSAGE</span>
-
-            <h2>
-              Let's <strong>Connect</strong>
-            </h2>
-
-            <p>
-              नीचे details भरें और WhatsApp के माध्यम से
-              हमें message भेजें।
-            </p>
-          </div>
-
-
-          <form onSubmit={handleSubmit}>
-
-            <div className="form-group">
-              <label htmlFor="name">
-                Your Name
-              </label>
-
-              <input
-                id="name"
-                name="name"
-                type="text"
-                placeholder="Enter your name"
-                required
-              />
-            </div>
-
-
-            <div className="form-group">
-              <label htmlFor="phone">
-                Mobile Number
-              </label>
-
-              <input
-                id="phone"
-                name="phone"
-                type="tel"
-                placeholder="Enter mobile number"
-                required
-              />
-            </div>
-
-
-            <div className="form-group">
-              <label htmlFor="message">
-                Service / Message
-              </label>
-
-              <textarea
-                id="message"
-                name="message"
-                rows={5}
-                placeholder="आपको किस service की जरूरत है?"
-                required
-              />
-            </div>
-
-
-            <button
-              type="submit"
-              className="contact-submit"
-            >
-              Send on WhatsApp →
-            </button>
-
+        <div className="contact-form-panel reveal-on-scroll">
+          <div className="form-panel-heading"><span className="section-kicker">SEND AN ENQUIRY</span><h2>How can we <em>help?</em></h2><p>Complete the details below. Your message will open in WhatsApp for you to send.</p></div>
+          <form onSubmit={handleSubmit} className="business-contact-form">
+            <label>Your name<input name="name" type="text" placeholder="Enter your full name" autoComplete="name" required /></label>
+            <label>Mobile number<input name="phone" type="tel" inputMode="tel" placeholder="Enter your mobile number" autoComplete="tel" required /></label>
+            <label>What do you need help with?
+              <select name="service" defaultValue="General enquiry">
+                <option>General enquiry</option><option>Online application / form</option><option>Government service</option><option>Aadhaar / PAN</option><option>Certificate</option><option>Education / vacancy</option><option>Digital / print service</option><option>Other</option>
+              </select>
+            </label>
+            <label>Your message<textarea name="message" rows={4} placeholder="Briefly describe what you need..." required /></label>
+            <button type="submit" className="button-primary form-submit">Continue to WhatsApp <span>↗</span></button>
+            <small className="form-privacy-note">Your message is prepared in WhatsApp. It is not submitted until you press Send there.</small>
           </form>
-
         </div>
-
       </section>
 
-
-      {/* QUICK CTA */}
-      <section className="contact-cta">
-
-        <div>
-          <span>SHIVAM ONLINE HUB</span>
-
-          <h2>
-            आपका digital काम,
-            <strong> आसान समाधान।</strong>
-          </h2>
-
-          <p>
-            आज ही हमसे संपर्क करें।
-          </p>
-        </div>
-
-        <Link
-          href="/services"
-          className="contact-cta-button"
-        >
-          Explore Services →
-        </Link>
-
-      </section>
-
-
-      {/* FOOTER */}
-      <footer className="contact-footer">
-
-        <div>
-          <strong>Shivam Online Hub</strong>
-          <small>Jan Suvidha Kendra</small>
-        </div>
-
-        <span>
-          © {new Date().getFullYear()} Shivam Online Hub
-        </span>
-
-      </footer>
-
+      <section className="contact-bottom-band"><div><span className="section-kicker">SHIVAM ONLINE HUB</span><h2>One message can make<br /><em>the next step easier.</em></h2></div><Link href="/services" className="button-light">Explore services <span>↗</span></Link></section>
     </main>
   );
 }

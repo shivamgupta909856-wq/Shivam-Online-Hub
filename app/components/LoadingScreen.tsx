@@ -7,46 +7,21 @@ export default function LoadingScreen() {
   const [hide, setHide] = useState(false);
 
   useEffect(() => {
-    const hideTimer = setTimeout(() => {
-      setHide(true);
-    }, 3000);
-
-    const removeTimer = setTimeout(() => {
-      setVisible(false);
-    }, 3600);
-
+    const hideTimer = window.setTimeout(() => setHide(true), 1100);
+    const removeTimer = window.setTimeout(() => setVisible(false), 1500);
     return () => {
-      clearTimeout(hideTimer);
-      clearTimeout(removeTimer);
+      window.clearTimeout(hideTimer);
+      window.clearTimeout(removeTimer);
     };
   }, []);
 
   if (!visible) return null;
 
   return (
-    <div className={`loading-screen ${hide ? "loading-hide" : ""}`}>
-      <div className="loading-content">
-
-        <div className="loading-logo-wrapper">
-          <div className="loading-ring"></div>
-
-          <div className="loading-logo">
-            <img
-              src="/logo2.png"
-              alt="Shivam Online Hub"
-            />
-          </div>
-        </div>
-
-        <h1>Shivam Online Hub</h1>
-
-        <p>JAN SUVIDHA KENDRA</p>
-
-        <div className="loading-line">
-          <span></span>
-        </div>
-
-      </div>
+    <div className={hide ? "brand-loader brand-loader-hide" : "brand-loader"} aria-label="Loading Shivam Online Hub">
+      <div className="brand-loader-card"><img src="/logo2.png" alt="Shivam Online Hub official logo" /></div>
+      <span className="brand-loader-line" />
+      <p>SHIVAM ONLINE HUB</p>
     </div>
   );
 }
