@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="footer-logo">
             <div className="footer-logo-box">
               <img
-                src="/logo2.png"
+                src="/brand-mark.svg"
                 alt="Shivam Online Hub"
               />
             </div>
