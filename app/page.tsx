@@ -172,7 +172,7 @@ export default function Home() {
     lineHeight: "1.6",
   }}
   >
-      सभी जरूरी online और digital services एक ही जगह।
+      Essential online and digital services, conveniently available in one place.
           </p>
 
         </div>
