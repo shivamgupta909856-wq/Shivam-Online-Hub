@@ -13496,3 +13496,45 @@ html{background:var(--soh-paper)!important;color-scheme:light}body{background:va
 @media(max-width:760px){.navbar-inner{width:calc(100% - 32px)!important;min-height:70px!important}.navbar-brand strong{font-size:16px!important}.hero-section{min-height:auto!important;padding:76px 24px 64px!important}.hero-title-animate{font-size:clamp(40px,11vw,58px)!important}.hero-text{font-size:15px!important}.hero-stats{gap:22px!important;flex-wrap:wrap!important}.home-services,.why-home,.about-education,.about-hub,.about-why,.services-container,.contact-container{padding:58px 20px!important}.home-service-grid,.why-home-grid,.services-grid{grid-template-columns:minmax(0,1fr)!important}.home-cta,.services-cta,.contact-cta{width:calc(100% - 32px)!important;padding:30px 24px!important;margin:30px auto 56px!important}.about-profile{padding:58px 22px!important;gap:34px!important}.contact-container{grid-template-columns:minmax(0,1fr)!important}.contact-form-card{padding:24px 18px!important}.footer-container{grid-template-columns:minmax(0,1fr)!important;gap:30px!important}.footer-bottom{flex-direction:column!important;gap:14px!important;text-align:center!important}}
 @media(min-width:520px) and (max-width:900px){.home-service-grid,.why-home-grid,.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Premium scroll reveal and micro-interactions */
+.soh-motion-ready .soh-reveal {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition:
+    opacity 720ms cubic-bezier(.2,.7,.2,1),
+    transform 720ms cubic-bezier(.2,.7,.2,1),
+    box-shadow 280ms ease,
+    border-color 280ms ease;
+  transition-delay: var(--soh-reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.soh-motion-ready .soh-reveal.soh-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+.home-service-card, .why-home-card, .service-premium-card,
+.about-info-card, .education-card, .contact-info-card {
+  transition: transform 320ms cubic-bezier(.2,.7,.2,1),
+    box-shadow 320ms ease, border-color 320ms ease !important;
+}
+.primary-btn, .secondary-btn, .about-primary-btn, .about-secondary-btn,
+.contact-submit, .footer-main-button, .navbar-menu a, .mobile-menu a {
+  transition: color 220ms ease, background-color 220ms ease,
+    border-color 220ms ease, transform 220ms ease, box-shadow 220ms ease !important;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+@media (max-width: 760px) {
+  .soh-motion-ready .soh-reveal {
+    transform: translate3d(0, 16px, 0);
+    transition-duration: 560ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .soh-motion-ready .soh-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
