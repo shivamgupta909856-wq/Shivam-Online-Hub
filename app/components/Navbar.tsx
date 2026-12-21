@@ -30,7 +30,7 @@ export default function Navbar() {
               Shivam <span>Online Hub</span>
             </strong>
 
-            <small>Jan Suvidha Kendra</small>
+            <small>Digital Service Center</small>
           </div>
         </Link>
 
