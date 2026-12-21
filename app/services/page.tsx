@@ -1,23 +1,30 @@
 import Link from "next/link";
 
-const services = [
-  ["01", "Aadhaar Services", "Aadhaar-related online services, update guidance and document assistance.", ["Aadhaar", "Documents"]],
-  ["02", "PAN Card Services", "New PAN applications, corrections and related online assistance.", ["New PAN", "Correction"]],
-  ["03", "Online Forms", "Admission, recruitment, scholarship and other online application forms.", ["Admission", "Recruitment"]],
-  ["04", "Government Services", "Assistance with eligible government schemes, services and applications.", ["Schemes", "Applications"]],
-  ["05", "Education Services", "Student registrations, examination forms and education-related assistance.", ["Students", "Examinations"]],
-  ["06", "Job & Vacancy Forms", "Online application support for government and private vacancies.", ["Jobs", "Vacancies"]],
-  ["07", "Railway Services", "Railway ticket booking assistance and related travel services.", ["Railway", "Travel"]],
-  ["08", "Bill Payment", "Convenient assistance with electricity, mobile and other bill payments.", ["Electricity", "Mobile"]],
-  ["09", "Digital & Print Services", "Document printing, scanning and digital document preparation.", ["Print", "Scan"]],
-  ["10", "E-Shram Card", "E-Shram registration, update guidance and related assistance.", ["Registration", "Update"]],
-  ["11", "Ayushman Card", "Ayushman card application and eligibility-related assistance.", ["Ayushman", "Eligibility"]],
-  ["12", "PM Kisan", "PM Kisan registration, e-KYC guidance and related online services.", ["Farmers", "e-KYC"]],
-  ["13", "Udyam Registration", "Udyam and MSME registration assistance for eligible applicants.", ["Udyam", "MSME"]],
-  ["14", "Income Certificate", "Online income certificate application and document guidance.", ["Certificate", "Documents"]],
-  ["15", "Caste Certificate", "Caste certificate application assistance and document guidance.", ["Certificate", "Documents"]],
-  ["16", "Samagra ID", "Samagra ID registration, correction and related online assistance.", ["Samagra", "Correction"]],
-  ["17", "Banking Assistance", "Guidance for available digital banking and account-related services.", ["Banking", "Digital"]],
+type ServiceItem = {
+  number: string;
+  title: string;
+  description: string;
+  tags: string[];
+};
+
+const services: ServiceItem[] = [
+  { number: "01", title: "Aadhaar Services", description: "Aadhaar-related online services, update guidance and document assistance.", tags: ["Aadhaar", "Documents"] },
+  { number: "02", title: "PAN Card Services", description: "New PAN applications, corrections and related online assistance.", tags: ["New PAN", "Correction"] },
+  { number: "03", title: "Online Forms", description: "Admission, recruitment, scholarship and other online application forms.", tags: ["Admission", "Recruitment"] },
+  { number: "04", title: "Government Services", description: "Assistance with eligible government schemes, services and applications.", tags: ["Schemes", "Applications"] },
+  { number: "05", title: "Education Services", description: "Student registrations, examination forms and education-related assistance.", tags: ["Students", "Examinations"] },
+  { number: "06", title: "Job & Vacancy Forms", description: "Online application support for government and private vacancies.", tags: ["Jobs", "Vacancies"] },
+  { number: "07", title: "Railway Services", description: "Railway ticket booking assistance and related travel services.", tags: ["Railway", "Travel"] },
+  { number: "08", title: "Bill Payment", description: "Convenient assistance with electricity, mobile and other bill payments.", tags: ["Electricity", "Mobile"] },
+  { number: "09", title: "Digital & Print Services", description: "Document printing, scanning and digital document preparation.", tags: ["Print", "Scan"] },
+  { number: "10", title: "E-Shram Card", description: "E-Shram registration, update guidance and related assistance.", tags: ["Registration", "Update"] },
+  { number: "11", title: "Ayushman Card", description: "Ayushman card application and eligibility-related assistance.", tags: ["Ayushman", "Eligibility"] },
+  { number: "12", title: "PM Kisan", description: "PM Kisan registration, e-KYC guidance and related online services.", tags: ["Farmers", "e-KYC"] },
+  { number: "13", title: "Udyam Registration", description: "Udyam and MSME registration assistance for eligible applicants.", tags: ["Udyam", "MSME"] },
+  { number: "14", title: "Income Certificate", description: "Online income certificate application and document guidance.", tags: ["Certificate", "Documents"] },
+  { number: "15", title: "Caste Certificate", description: "Caste certificate application assistance and document guidance.", tags: ["Certificate", "Documents"] },
+  { number: "16", title: "Samagra ID", description: "Samagra ID registration, correction and related online assistance.", tags: ["Samagra", "Correction"] },
+  { number: "17", title: "Banking Assistance", description: "Guidance for available digital banking and account-related services.", tags: ["Banking", "Digital"] },
 ];
 
 export default function ServicesPage() {
@@ -29,21 +36,19 @@ export default function ServicesPage() {
         <p>Explore our range of online, government, education and digital assistance services. Contact us if you need help choosing the right one.</p>
         <div className="page-breadcrumb"><Link href="/">Home</Link><span>/</span>Services</div>
       </section>
-
       <section className="section-wrap services-list-section">
         <div className="section-topline reveal-on-scroll"><span>OUR SERVICE DIRECTORY</span><span>{String(services.length).padStart(2, "0")} SERVICE CATEGORIES</span></div>
         <div className="services-v2-grid">
-          {services.map(([number, title, description, tags], index) => (
-            <article className="service-v2-card reveal-on-scroll" key={number} style={{ transitionDelay: `${(index % 4) * 55}ms` }}>
-              <div className="service-v2-top"><span>{number}</span><span>↗</span></div>
-              <h2>{title}</h2><p>{description}</p>
-              <div className="service-v2-tags">{(tags as string[]).map((tag) => <span key={tag}>{tag}</span>)}</div>
+          {services.map((service, index) => (
+            <article className="service-v2-card reveal-on-scroll" key={service.number} style={{ transitionDelay: `${(index % 4) * 55}ms` }}>
+              <div className="service-v2-top"><span>{service.number}</span><span>↗</span></div>
+              <h2>{service.title}</h2><p>{service.description}</p>
+              <div className="service-v2-tags">{service.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
               <Link href="/contact">Enquire about this service <b>↗</b></Link>
             </article>
           ))}
         </div>
       </section>
-
       <section className="contact-bottom-band"><div><span className="section-kicker">NOT SURE WHERE TO START?</span><h2>Tell us what you<br /><em>are trying to do.</em></h2><p>We’ll help you identify the appropriate service and next step.</p></div><Link href="/contact" className="button-light">Ask a question <span>↗</span></Link></section>
     </main>
   );
