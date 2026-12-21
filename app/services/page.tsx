@@ -1,271 +1,50 @@
 import Link from "next/link";
 
 const services = [
-  {
-    icon: "🪪",
-    title: "Aadhaar Services",
-    description:
-      "Aadhaar related online services, update assistance and document guidance.",
-    tags: ["Aadhaar", "Update", "Documents"],
-    link: "/services/aadhaar",
-  },
-  {
-    icon: "💳",
-    title: "PAN Card Services",
-    description:
-      "New PAN application, correction and other PAN related online assistance.",
-    tags: ["New PAN", "Correction", "Online"],
-    link: "/services/pan-card",
-  },
-  {
-    icon: "📄",
-    title: "Online Forms",
-    description:
-      "Admission, scholarship, vacancy and other online application forms.",
-    tags: ["Admission", "Forms", "Scholarship"],
-    link: "/services/online-form",
-  },
-  {
-    icon: "🏛️",
-    title: "Government Services",
-    description:
-      "Government schemes, certificates, applications and other government services.",
-    tags: ["Government", "Schemes", "Certificates"],
-    link: "/services/government",
-  },
-  {
-    icon: "🎓",
-    title: "Education Services",
-    description:
-      "Admission, examination, scholarship and other education related assistance.",
-    tags: ["Admission", "Exam", "Scholarship"],
-    link: "/services/education",
-  },
-  {
-    icon: "💼",
-    title: "Job & Vacancy Forms",
-    description:
-      "Government and private job vacancy forms and online application assistance.",
-    tags: ["Jobs", "Vacancy", "Recruitment"],
-    link: "/services/job-vacancy",
-  },
-  {
-    icon: "🚆",
-    title: "Railway Services",
-    description:
-      "Railway ticket booking assistance and other available railway services.",
-    tags: ["Railway", "Ticket", "Travel"],
-    link: "/services/railway",
-  },
-  {
-    icon: "💡",
-    title: "Bill Payment",
-    description:
-      "Electricity, mobile and other online bill payment assistance.",
-    tags: ["Electricity", "Mobile", "Bills"],
-    link: "/services/bill-payment",
-  },
-  {
-    icon: "🖨️",
-    title: "Digital & Print Services",
-    description:
-      "Printing, scanning, document preparation and other digital services.",
-    tags: ["Print", "Scan", "Documents"],
-    link: "/services/digital-print",
-  },
-
-  {
-    icon: "👷",
-    title: "E-Shram Card",
-    description:
-      "E-Shram Card registration, update assistance and related online services.",
-    tags: ["E-Shram", "Registration", "Update"],
-    link: "/services/e-shram",
-  },
-  {
-    icon: "💚",
-    title: "Ayushman Card",
-    description:
-      "Ayushman Card application, eligibility assistance and related online services.",
-    tags: ["Ayushman", "Health", "Card"],
-    link: "/services/ayushman-card",
-  },
-  {
-    icon: "🌾",
-    title: "PM Kisan",
-    description:
-      "PM Kisan related online services, registration and application assistance.",
-    tags: ["PM Kisan", "Farmer", "Online"],
-    link: "/services/pm-kisan",
-  },
-  {
-    icon: "🏢",
-    title: "Udyam Registration",
-    description:
-      "Udyam Registration and MSME related online registration assistance.",
-    tags: ["Udyam", "MSME", "Registration"],
-    link: "/services/udyam",
-  },
-  {
-    icon: "📑",
-    title: "Income Certificate",
-    description:
-      "Online income certificate application and document assistance.",
-    tags: ["Income", "Certificate", "Online"],
-    link: "/services/income-certificate",
-  },
-  {
-    icon: "📜",
-    title: "Caste Certificate",
-    description:
-      "Online caste certificate application and document assistance.",
-    tags: ["Caste", "Certificate", "Online"],
-    link: "/services/caste-certificate",
-  },
-  {
-    icon: "👨‍👩‍👧‍👦",
-    title: "Samagra ID",
-    description:
-      "Samagra ID registration, correction and related online assistance.",
-    tags: ["Samagra", "ID", "Correction"],
-    link: "/services/samagra-id",
-  },
-  {
-    icon: "🏦",
-    title: "Bank Account Services",
-    description:
-      "Bank account related online assistance and digital banking services.",
-    tags: ["Banking", "Account", "Digital"],
-    link: "/services/bank-account",
-  },
+  ["01", "Aadhaar Services", "Aadhaar-related online services, update guidance and document assistance.", ["Aadhaar", "Documents"]],
+  ["02", "PAN Card Services", "New PAN applications, corrections and related online assistance.", ["New PAN", "Correction"]],
+  ["03", "Online Forms", "Admission, recruitment, scholarship and other online application forms.", ["Admission", "Recruitment"]],
+  ["04", "Government Services", "Assistance with eligible government schemes, services and applications.", ["Schemes", "Applications"]],
+  ["05", "Education Services", "Student registrations, examination forms and education-related assistance.", ["Students", "Examinations"]],
+  ["06", "Job & Vacancy Forms", "Online application support for government and private vacancies.", ["Jobs", "Vacancies"]],
+  ["07", "Railway Services", "Railway ticket booking assistance and related travel services.", ["Railway", "Travel"]],
+  ["08", "Bill Payment", "Convenient assistance with electricity, mobile and other bill payments.", ["Electricity", "Mobile"]],
+  ["09", "Digital & Print Services", "Document printing, scanning and digital document preparation.", ["Print", "Scan"]],
+  ["10", "E-Shram Card", "E-Shram registration, update guidance and related assistance.", ["Registration", "Update"]],
+  ["11", "Ayushman Card", "Ayushman card application and eligibility-related assistance.", ["Ayushman", "Eligibility"]],
+  ["12", "PM Kisan", "PM Kisan registration, e-KYC guidance and related online services.", ["Farmers", "e-KYC"]],
+  ["13", "Udyam Registration", "Udyam and MSME registration assistance for eligible applicants.", ["Udyam", "MSME"]],
+  ["14", "Income Certificate", "Online income certificate application and document guidance.", ["Certificate", "Documents"]],
+  ["15", "Caste Certificate", "Caste certificate application assistance and document guidance.", ["Certificate", "Documents"]],
+  ["16", "Samagra ID", "Samagra ID registration, correction and related online assistance.", ["Samagra", "Correction"]],
+  ["17", "Banking Assistance", "Guidance for available digital banking and account-related services.", ["Banking", "Digital"]],
 ];
 
 export default function ServicesPage() {
   return (
-    <main className="services-page">
-
-      {/* HERO */}
-      <section className="services-hero">
-
-        <div className="services-badge">
-          ⚡ DIGITAL SERVICES • ONLINE SOLUTIONS
-        </div>
-
-        <h1>
-          Online <span>Services</span>
-        </h1>
-
-        <p>
-          Shivam Online Hub एक Jan Suvidha Kendra है जहाँ
-          Aadhaar, PAN Card, E-Shram Card, Ayushman Card,
-          PM Kisan, Udyam Registration, certificates,
-          online forms, government services, railway services,
-          bill payment और digital services की online assistance मिलती है।
-        </p>
-
-        <div
-          style={{
-            marginTop: "15px",
-            fontWeight: "700",
-            fontSize: "16px",
-          }}
-        >
-          Total Services: {services.length}
-        </div>
-
+    <main className="business-page services-page-v2">
+      <section className="inner-page-hero">
+        <div className="eyebrow"><span /> PRACTICAL HELP FOR EVERYDAY NEEDS</div>
+        <h1>Services designed around <em>your needs.</em></h1>
+        <p>Explore our range of online, government, education and digital assistance services. Contact us if you need help choosing the right one.</p>
+        <div className="page-breadcrumb"><Link href="/">Home</Link><span>/</span>Services</div>
       </section>
 
-
-      {/* SERVICES */}
-      <section className="services-container">
-
-        <div className="services-grid">
-
-          {services.map((service, index) => (
-
-            <div
-              className="service-premium-card"
-              key={service.title}
-            >
-
-              <div className="service-number">
-                {String(index + 1).padStart(2, "0")}
-              </div>
-
-              <div className="service-big-icon">
-                {service.icon}
-              </div>
-
-              <h2>
-                {service.title}
-              </h2>
-
-              <p>
-                {service.description}
-              </p>
-
-              <div className="service-tags">
-
-                {service.tags.map((tag) => (
-                  <span key={tag}>
-                    {tag}
-                  </span>
-                ))}
-
-              </div>
-
-              <Link
-                href={service.link}
-                className="service-action"
-              >
-                <span>
-                  View Service
-                </span>
-
-                <span>
-                  →
-                </span>
-              </Link>
-
-            </div>
-
+      <section className="section-wrap services-list-section">
+        <div className="section-topline reveal-on-scroll"><span>OUR SERVICE DIRECTORY</span><span>{String(services.length).padStart(2, "0")} SERVICE CATEGORIES</span></div>
+        <div className="services-v2-grid">
+          {services.map(([number, title, description, tags], index) => (
+            <article className="service-v2-card reveal-on-scroll" key={number} style={{ transitionDelay: `${(index % 4) * 55}ms` }}>
+              <div className="service-v2-top"><span>{number}</span><span>↗</span></div>
+              <h2>{title}</h2><p>{description}</p>
+              <div className="service-v2-tags">{(tags as string[]).map((tag) => <span key={tag}>{tag}</span>)}</div>
+              <Link href="/contact">Enquire about this service <b>↗</b></Link>
+            </article>
           ))}
-
         </div>
-
       </section>
 
-
-      {/* CTA */}
-      <section className="services-cta">
-
-        <div className="services-cta-content">
-
-          <span>
-            NEED HELP?
-          </span>
-
-          <h2>
-            आपका काम,
-            <strong> हमारी जिम्मेदारी।</strong>
-          </h2>
-
-          <p>
-            किसी service के बारे में जानकारी चाहिए?
-            पहले service की details देखें और फिर हमसे contact करें।
-          </p>
-
-        </div>
-
-        <Link
-          href="/contact"
-          className="services-cta-button"
-        >
-          Contact Us →
-        </Link>
-
-      </section>
-
+      <section className="contact-bottom-band"><div><span className="section-kicker">NOT SURE WHERE TO START?</span><h2>Tell us what you<br /><em>are trying to do.</em></h2><p>We’ll help you identify the appropriate service and next step.</p></div><Link href="/contact" className="button-light">Ask a question <span>↗</span></Link></section>
     </main>
   );
 }
