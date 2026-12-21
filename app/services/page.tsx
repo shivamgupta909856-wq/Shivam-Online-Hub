@@ -247,7 +247,7 @@ export default function ServicesPage() {
           </h2>
 
           <p>
-            Need information about a service? Explore the details or get in touch with our team.ls देखें और फिर हमसे contact करें।
+            Need information about a service? Explore the details or get in touch with our team.
           </p>
 
         </div>
