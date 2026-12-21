@@ -17,7 +17,7 @@ export default function AboutPage() {
 
       <section className="soh-founder-section">
         <div className="soh-founder-image">
-          <img src="/shivam-gupta.jpg" alt="Shivam Gupta, founder of Shivam Online Hub" />
+          <img src="/brand-mark.svg" alt="Shivam Gupta, founder of Shivam Online Hub" />
         </div>
         <div className="soh-founder-copy">
           <div className="eyebrow"><span /> MEET THE FOUNDER</div>
