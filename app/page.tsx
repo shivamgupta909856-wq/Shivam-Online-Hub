@@ -33,14 +33,16 @@ export default function Home() {
               <div><strong>Local</strong><small>Friendly support</small></div>
             </div>
           </div>
-          <aside className="premium-hero-panel">
-            <div className="hero-panel-top"><span>ABOUT SHIVAM ONLINE HUB</span><span>SIDHI · MADHYA PRADESH</span></div>
-            <div className="hero-panel-copy">
-              <h2>Your local partner for essential digital services.</h2>
-              <p>We help individuals and families navigate online applications, public services and everyday digital tasks with clarity and care.</p>
-              <Link href="/about" className="premium-text-link">Discover our approach <span>↗</span></Link>
+          <aside className="premium-hero-panel premium-hero-brand-panel">
+            <div className="hero-panel-top"><span>SHIVAM ONLINE HUB</span><span>SIDHI · MADHYA PRADESH</span></div>
+            <div className="premium-hero-logo-frame">
+              <img src="/logo2.png" alt="Official Shivam Online Hub logo" />
             </div>
-            <div className="hero-panel-bottom"><span>LOCAL KNOWLEDGE. PERSONAL SUPPORT.</span><span>01 / 01</span></div>
+            <div className="premium-hero-brand-caption">
+              <strong>Digital services, closer to you.</strong>
+              <span>PERSONAL SUPPORT · CLEAR GUIDANCE</span>
+            </div>
+            <div className="hero-panel-bottom"><span>YOUR LOCAL DIGITAL SERVICE PARTNER</span><span>01 / 01</span></div>
           </aside>
         </div>
         <div className="premium-hero-foot"><span>PERSONAL ASSISTANCE</span><span>TRANSPARENT PROCESS</span><span>COMMUNITY FIRST</span></div>
