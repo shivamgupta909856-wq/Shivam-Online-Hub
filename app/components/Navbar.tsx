@@ -21,7 +21,7 @@ export default function Navbar() {
           onClick={closeMenu}
         >
           <img
-            src="/brand-mark.svg"
+            src="/logo2.png"
             alt="Shivam Online Hub"
           />
 
