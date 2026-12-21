@@ -156,11 +156,7 @@ export default function ServicesPage() {
         </h1>
 
         <p>
-          Shivam Online Hub एक Jan Suvidha Kendra है जहाँ
-          Aadhaar, PAN Card, E-Shram Card, Ayushman Card,
-          PM Kisan, Udyam Registration, certificates,
-          online forms, government services, railway services,
-          bill payment और digital services की online assistance मिलती है।
+          Shivam Online Hub provides assistance with Aadhaar, PAN Card, E-Shram, Ayushman, PM Kisan, Udyam Registration, certificates, online forms, government services, railway services, bill payments, and digital services.
         </p>
 
         <div
@@ -246,13 +242,12 @@ export default function ServicesPage() {
           </span>
 
           <h2>
-            आपका काम,
-            <strong> हमारी जिम्मेदारी।</strong>
+            Your task,
+            <strong> our commitment.</strong>
           </h2>
 
           <p>
-            किसी service के बारे में जानकारी चाहिए?
-            पहले service की details देखें और फिर हमसे contact करें।
+            Need information about a service? Explore the details or get in touch with our team.ls देखें और फिर हमसे contact करें।
           </p>
 
         </div>
