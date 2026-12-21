@@ -33,14 +33,15 @@ export default function Home() {
               <div><strong>Local</strong><small>Friendly support</small></div>
             </div>
           </div>
-          <div className="premium-hero-panel">
-            <div className="hero-panel-top"><span>SHIVAM ONLINE HUB</span><span>EST. &nbsp; DIGITAL SERVICES</span></div>
-            <div className="hero-panel-mark">S<span>.</span></div>
-            <div className="hero-panel-rule" />
-            <h2>Your trusted<br />Jan Suvidha Kendra.</h2>
-            <p>One destination for everyday digital needs.</p>
-            <div className="hero-panel-bottom"><span>SIDHI · MADHYA PRADESH</span><span>01 / 03</span></div>
-          </div>
+          <aside className="premium-hero-panel">
+            <div className="hero-panel-top"><span>ABOUT SHIVAM ONLINE HUB</span><span>SIDHI · MADHYA PRADESH</span></div>
+            <div className="hero-panel-copy">
+              <h2>Your local partner for essential digital services.</h2>
+              <p>We help individuals and families navigate online applications, public services and everyday digital tasks with clarity and care.</p>
+              <Link href="/about" className="premium-text-link">Discover our approach <span>↗</span></Link>
+            </div>
+            <div className="hero-panel-bottom"><span>LOCAL KNOWLEDGE. PERSONAL SUPPORT.</span><span>01 / 01</span></div>
+          </aside>
         </div>
         <div className="premium-hero-foot"><span>PERSONAL ASSISTANCE</span><span>TRANSPARENT PROCESS</span><span>COMMUNITY FIRST</span></div>
       </section>
