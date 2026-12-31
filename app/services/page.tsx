@@ -44,7 +44,7 @@ export default function ServicesPage() {
               <div className="service-v2-top"><span>{service.number}</span><span>↗</span></div>
               <h2>{service.title}</h2><p>{service.description}</p>
               <div className="service-v2-tags">{service.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
-              <Link href="/contact">Enquire about this service <b>↗</b></Link>
+              <Link href={`/contact?service=${encodeURIComponent(service.title)}`}>Ask about this service <b>↗</b></Link>
             </article>
           ))}
         </div>
