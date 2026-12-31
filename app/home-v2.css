@@ -692,3 +692,23 @@ body::before, body::after { display: none !important; }
 @media(max-width:850px){.soh-business-hero{grid-template-columns:1fr;gap:35px;padding:65px 0 50px;}.soh-hero-identity{max-width:480px;width:100%;}.soh-business-facts{margin-top:36px;}.soh-process>div{padding:4px 13px;}}
 @media(max-width:600px){.soh-business-home{padding:0 17px 50px;}.soh-hero-copy h1{font-size:46px;letter-spacing:-2.5px;}.soh-hero-lead{font-size:14px;}.soh-business-facts{justify-content:space-between;gap:8px;}.soh-business-facts div{padding-right:10px;margin-right:0;}.soh-business-facts span{max-width:90px;line-height:1.4;}.soh-process{grid-template-columns:1fr;gap:0;}.soh-process>div,.soh-process>div:first-child{padding:13px 2px;border-right:0;border-bottom:1px solid var(--soh-border);}.soh-process>div:last-child{border-bottom:0;}.soh-directory{padding-top:65px;}.soh-directory-heading{align-items:flex-start;flex-direction:column;gap:12px;}.soh-directory-heading h2{font-size:32px;}.soh-service-row{grid-template-columns:55px minmax(0,1fr) 16px;gap:10px;padding:12px 4px;}.soh-service-type{display:none;}.soh-service-info strong{font-size:12px;}.soh-service-info small{font-size:9px;}.soh-contact-band{align-items:flex-start;flex-direction:column;margin-top:55px;}.soh-contact-band h2{font-size:22px;}}
 @media(prefers-reduced-motion:reduce){.soh-service-row{transition:none;}}
+
+
+/* DESIGN TOKEN BRIDGE — shared tokens for the business homepage */
+:root {
+  --soh-page: var(--v2-page);
+  --soh-surface: var(--v2-surface);
+  --soh-soft: var(--v2-surface-soft);
+  --soh-ink: var(--v2-text);
+  --soh-muted: var(--v2-muted);
+  --soh-border: var(--v2-line);
+  --soh-primary: var(--v2-blue);
+  --soh-primary-deep: var(--v2-blue-deep);
+  --soh-primary-bright: var(--v2-blue-bright);
+}
+html[data-theme="dark"] .soh-primary-link,
+html[data-theme="dark"] .soh-contact-band > a { color:#211E24; background:#B8A7C7; border-color:#B8A7C7; }
+.soh-business-home, .soh-business-home * { box-sizing:border-box; }
+.soh-business-home a { text-decoration:none; }
+.soh-business-home h1, .soh-business-home h2, .soh-business-home h3 { letter-spacing:-.025em; }
+.soh-navbar-actions .v2-theme-toggle { font-size:11px; }
