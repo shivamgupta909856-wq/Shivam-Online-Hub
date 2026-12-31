@@ -13778,3 +13778,9 @@ html[data-theme="dark"] .about-principles { background:var(--white)!important; }
 html,body,body *,button,input,textarea,select {
   font-family:Inter,"Segoe UI Variable","Segoe UI",Aptos,"Helvetica Neue",sans-serif!important;
 }
+
+
+/* Keep the legacy stylesheet from forcing an unavailable font asset. */
+html, body, body *, button, input, textarea, select {
+  font-family: "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+}
