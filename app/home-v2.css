@@ -18,12 +18,12 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --v2-page: #081329;
-  --v2-surface: #101f3b;
-  --v2-surface-soft: #14284c;
-  --v2-text: #f1f5ff;
-  --v2-muted: #a8b7d2;
-  --v2-line: rgba(166, 190, 235, .17);
+  --v2-page: #211E24;
+  --v2-surface: #2C2830;
+  --v2-surface-soft: #39323E;
+  --v2-text: #F3EEF5;
+  --v2-muted: #BDB3C2;
+  --v2-line: rgba(196, 179, 210, .20);
   --v2-blue: #B8A7C7;
   --v2-blue-deep: #EEE7F2;
   --v2-blue-bright: #C4B3D2;
@@ -223,4 +223,152 @@ html[data-theme="dark"] .v2-foot-check { color: #8ce4b7; background: #163d31; }
 }
 @media (prefers-reduced-motion: reduce) {
   .v2-home *, .v2-navbar * { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+
+/* =========================================================
+   V2.1 — COMPLETE DUSTY PURPLE + CHARCOAL SITE THEME
+   Shared tokens also skin the existing inner pages, forms,
+   cards, footer and navigation without changing their layout.
+   ========================================================= */
+:root {
+  --soh-primary: #6B587C;
+  --soh-primary-deep: #4A3D55;
+  --soh-accent: #8B769D;
+  --soh-page: #F3F0F5;
+  --soh-surface: #FFFFFF;
+  --soh-soft: #E9E3ED;
+  --soh-ink: #2C2830;
+  --soh-muted: #746B78;
+  --soh-border: #D8CFDC;
+}
+html[data-theme="dark"] {
+  --soh-page: #211E24;
+  --soh-surface: #2C2830;
+  --soh-soft: #39323E;
+  --soh-ink: #F3EEF5;
+  --soh-muted: #BDB3C2;
+  --soh-border: rgba(196,179,210,.20);
+}
+html, body { background: var(--soh-page) !important; color: var(--soh-ink); }
+body { transition: background-color .35s ease, color .35s ease; }
+.site-content { color: var(--soh-ink); }
+.tech-background {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(139,118,157,.16), transparent 34%),
+    radial-gradient(circle at 82% 28%, rgba(107,88,124,.13), transparent 36%),
+    radial-gradient(circle at 50% 92%, rgba(74,61,85,.10), transparent 36%),
+    var(--soh-page) !important;
+}
+.background-grid {
+  background-image:
+    linear-gradient(rgba(107,88,124,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(107,88,124,.055) 1px, transparent 1px) !important;
+}
+.glow-1, .glow-2, .glow-3 { background: rgba(107,88,124,.15) !important; }
+.navbar, .mobile-menu {
+  background: color-mix(in srgb, var(--soh-surface) 94%, transparent) !important;
+  color: var(--soh-ink) !important;
+  border-color: var(--soh-border) !important;
+  box-shadow: 0 8px 28px rgba(44,40,48,.08) !important;
+  backdrop-filter: blur(18px);
+}
+.navbar-title, .navbar-title span, .navbar-subtitle,
+.navbar-menu a, .mobile-menu a { color: var(--soh-ink) !important; }
+.navbar-title span, .navbar-menu a:hover, .mobile-menu a:hover { color: var(--soh-primary) !important; }
+.navbar-toggle { background: var(--soh-surface) !important; border-color: var(--soh-border) !important; }
+.navbar-toggle span { background: var(--soh-ink) !important; }
+.hero-badge, .page-tag, .about-tag, .services-badge, .contact-badge,
+.section-heading > span, .section-heading span { color: var(--soh-primary) !important; }
+.hero h1, .hero-content h1, .page-hero h1, .about-hero h1,
+.contact-hero h1, .services-hero h1, .section-heading h2,
+.about-services h2, .why-us h2 { color: var(--soh-ink) !important; }
+.hero h1 span, .hero-content h1 span, .page-hero h1 span,
+.about-hero h1 span, .contact-hero h1 span, .services-hero h1 span,
+.section-heading h2 strong, .section-heading h2 span { color: var(--soh-primary) !important; }
+.hero-description, .hero-text, .page-hero > p:last-child,
+.about-subtitle, .services-hero p, .contact-hero p,
+.home-service-card p, .service-card p, .about-card p,
+.why-grid p, .why-grid div, .contact-info-card p { color: var(--soh-muted) !important; }
+.home-service-card, .why-home-card, .service-premium-card,
+.service-detail-card, .service-card, .about-card, .mini-service,
+.why-grid div, .contact-info-card, .contact-form,
+.floating-card, .service-detail-card {
+  background: var(--soh-surface) !important;
+  color: var(--soh-ink) !important;
+  border: 1px solid var(--soh-border) !important;
+  box-shadow: 0 12px 35px rgba(44,40,48,.07);
+}
+.home-service-card h3, .why-home-card h3, .service-premium-card h2,
+.service-card h2, .about-card h2, .mini-service h3,
+.why-grid h3, .contact-info-card h3, .contact-form h2 { color: var(--soh-ink) !important; }
+.service-icon, .service-big-icon, .large-service-icon, .about-icon,
+.contact-icon, .why-home-card > div {
+  background: var(--soh-soft) !important;
+  color: var(--soh-primary) !important;
+}
+.primary-button, .primary-btn, .services-cta-button, .service-action {
+  background: linear-gradient(135deg, #78648A, #4A3D55) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+  box-shadow: 0 10px 26px rgba(74,61,85,.20) !important;
+}
+.secondary-button, .secondary-btn, .view-all-button, .services-button {
+  background: var(--soh-surface) !important;
+  color: var(--soh-primary) !important;
+  border: 1px solid var(--soh-border) !important;
+}
+.home-cta, .about-cta, .services-cta {
+  background: linear-gradient(120deg, #4A3D55, #6B587C 65%, #8B769D) !important;
+  border-color: rgba(196,179,210,.32) !important;
+}
+.home-cta h2, .about-cta h2, .services-cta h2,
+.home-cta p, .about-cta p, .services-cta p { color: #fff !important; }
+.contact-form input, .contact-form textarea, .contact-form select,
+.contact-page input, .contact-page textarea, .contact-page select {
+  background: var(--soh-page) !important;
+  color: var(--soh-ink) !important;
+  border: 1px solid var(--soh-border) !important;
+}
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--soh-muted) !important; }
+.service-tags span { background: var(--soh-soft) !important; color: var(--soh-primary) !important; }
+.navbar-menu a:hover, .mobile-menu a:hover { background: color-mix(in srgb, var(--soh-primary) 9%, transparent) !important; }
+html[data-theme="dark"] .home-service-card,
+html[data-theme="dark"] .why-home-card,
+html[data-theme="dark"] .service-premium-card,
+html[data-theme="dark"] .service-detail-card,
+html[data-theme="dark"] .service-card,
+html[data-theme="dark"] .about-card,
+html[data-theme="dark"] .mini-service,
+html[data-theme="dark"] .why-grid div,
+html[data-theme="dark"] .contact-info-card,
+html[data-theme="dark"] .contact-form { box-shadow: 0 16px 42px rgba(0,0,0,.18) !important; }
+html[data-theme="dark"] .v2-cta { background: linear-gradient(120deg, #39313F, #6B587C 65%, #8B769D); }
+
+/* Scroll-triggered reveal: elements animate when they enter the viewport. */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 34px, 0);
+  filter: blur(4px);
+  transition:
+    opacity .72s cubic-bezier(.22,1,.36,1),
+    transform .72s cubic-bezier(.22,1,.36,1),
+    filter .72s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0,0,0);
+  filter: blur(0);
+}
+.scroll-reveal.reveal-left { transform: translate3d(-30px,18px,0); }
+.scroll-reveal.reveal-left.is-visible { transform: translate3d(0,0,0); }
+.scroll-reveal.reveal-right { transform: translate3d(30px,18px,0); }
+.scroll-reveal.reveal-right.is-visible { transform: translate3d(0,0,0); }
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal, .scroll-reveal.is-visible {
+    opacity: 1 !important; transform: none !important; filter: none !important;
+    transition: none !important; animation: none !important;
+  }
 }
