@@ -833,3 +833,14 @@ html[data-theme="dark"] .soh-about-label { background:var(--v2-surface-soft); }
 @media(prefers-reduced-motion:reduce) {
   .soh-home-refined *, .soh-about-refined * { scroll-behavior:auto!important; transition:none!important; animation:none!important; }
 }
+
+
+/* Brand mark is deliberately secondary to the business name. */
+.v2-navbar-logo img { width:29px!important; height:29px!important; object-fit:contain; }
+.v2-navbar-inner { min-height:70px; }
+.v2-navbar-logo .navbar-brand strong { font-size:16px!important; letter-spacing:-.35px; }
+.v2-navbar-logo .navbar-brand small { font-size:10px!important; letter-spacing:.2px; }
+@media(max-width:760px) {
+  .v2-navbar-logo img { width:25px!important; height:25px!important; }
+  .v2-navbar-inner { height:66px; }
+}
