@@ -33,7 +33,7 @@ export default function ServicesPage() {
       <section className="inner-page-hero">
         <div className="eyebrow"><span /> PRACTICAL HELP FOR EVERYDAY NEEDS</div>
         <h1>Services designed around <em>your needs.</em></h1>
-        <p>Explore our range of online, government, education and digital assistance services. Contact us if you need help choosing the right one.</p>
+        <p>Explore our range of online, government, education and digital assistance services. Contact us if you need help choosing the right one.</p><p className="services-important-note">Service availability and requirements may change. Please confirm documents and applicable charges before proceeding. Final government approvals are made by the relevant authority.</p>
         <div className="page-breadcrumb"><Link href="/">Home</Link><span>/</span>Services</div>
       </section>
       <section className="section-wrap services-list-section">
