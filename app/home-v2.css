@@ -372,3 +372,34 @@ html[data-theme="dark"] .v2-cta { background: linear-gradient(120deg, #39313F, #
     transition: none !important; animation: none !important;
   }
 }
+
+
+/* Footer and shared lower-page elements */
+.premium-footer {
+  background: var(--soh-surface) !important;
+  color: var(--soh-ink) !important;
+  border-top: 1px solid var(--soh-border) !important;
+}
+.premium-footer h3, .premium-footer h4,
+.premium-footer strong, .premium-footer .footer-logo span,
+.premium-footer .footer-description,
+.premium-footer .footer-contact-item p,
+.premium-footer .footer-bottom p,
+.premium-footer .footer-legal a,
+.premium-footer .footer-column a { color: var(--soh-ink) !important; }
+.premium-footer .footer-column a:hover,
+.premium-footer .footer-legal a:hover { color: var(--soh-primary) !important; }
+.premium-footer .footer-logo-box,
+.premium-footer .footer-socials a,
+.premium-footer .footer-main-button {
+  background: var(--soh-soft) !important;
+  color: var(--soh-primary) !important;
+  border-color: var(--soh-border) !important;
+}
+.premium-footer .footer-main-button {
+  background: linear-gradient(135deg, #78648A, #4A3D55) !important;
+  color: #fff !important;
+}
+.premium-footer .footer-line { background: var(--soh-border) !important; }
+.premium-footer .footer-glow { background: radial-gradient(circle, rgba(107,88,124,.10), transparent 68%) !important; }
+html[data-theme="dark"] .premium-footer { background: #252129 !important; }
