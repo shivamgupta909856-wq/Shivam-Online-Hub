@@ -1,19 +1,26 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent } from "react";
+import { FormEvent, useEffect, useState } from "react";
 
 const email = "shivamonlinehubofficial@gmail.com";
 const phone = "919098569757";
 
+const serviceOptions = ["General enquiry", "Aadhaar Services", "PAN Card Services", "Online Forms", "Government Services", "Education Services", "Job & Vacancy Forms", "Railway Services", "Bill Payment", "Digital & Print Services", "E-Shram Card", "Ayushman Card", "PM Kisan", "Udyam Registration", "Income Certificate", "Caste Certificate", "Samagra ID", "Banking Assistance", "Other"];
+
 export default function ContactPage() {
+  const [selectedService, setSelectedService] = useState("General enquiry");
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get("service");
+    if (requested && serviceOptions.includes(requested)) setSelectedService(requested);
+  }, []);
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
     const name = String(data.get("name") || "");
     const mobile = String(data.get("phone") || "");
-    const service = String(data.get("service") || "General enquiry");
+    const service = selectedService;
     const message = String(data.get("message") || "");
     const body = `Hello Shivam Online Hub,
 
@@ -51,7 +58,7 @@ ${message}`;
           <div className="form-panel-heading"><span className="section-kicker">SEND AN ENQUIRY</span><h2>How can we <em>help?</em></h2><p>Complete the details below. Your message will open in WhatsApp for you to send.</p></div>
           <form onSubmit={handleSubmit} className="business-contact-form">
             <label>Your name<input name="name" type="text" placeholder="Enter your full name" autoComplete="name" required /></label>
-            <label>Mobile number<input name="phone" type="tel" inputMode="tel" placeholder="Enter your mobile number" autoComplete="tel" required /></label>
+            <label>Mobile number<input name="phone" type="tel" inputMode="tel" placeholder="10-digit mobile number" autoComplete="tel-national" inputMode="numeric" pattern="[6-9][0-9]{9}" maxLength={10} title="Enter a valid 10-digit Indian mobile number" required /></label>
             <label>What do you need help with?
               <select name="service" defaultValue="General enquiry">
                 <option>General enquiry</option><option>Online application / form</option><option>Government service</option><option>Aadhaar / PAN</option><option>Certificate</option><option>Education / vacancy</option><option>Digital / print service</option><option>Other</option>
@@ -59,7 +66,7 @@ ${message}`;
             </label>
             <label>Your message<textarea name="message" rows={4} placeholder="Briefly describe what you need..." required /></label>
             <button type="submit" className="button-primary form-submit">Continue to WhatsApp <span>↗</span></button>
-            <small className="form-privacy-note">Your message is prepared in WhatsApp. It is not submitted until you press Send there.</small>
+            <small className="form-privacy-note">This website does not store your enquiry. Your message opens in WhatsApp; review it and press Send there if you wish.</small>
           </form>
         </div>
       </section>
