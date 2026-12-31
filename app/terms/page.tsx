@@ -2,100 +2,27 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Terms & Conditions | Shivam Online Hub",
-  description:
-    "Terms and Conditions of Shivam Online Hub - Jan Suvidha Kendra.",
+  description: "Terms for using the Shivam Online Hub website and enquiry services.",
 };
 
 export default function TermsPage() {
   return (
     <main className="legal-page">
       <section className="legal-hero">
-        <span>LEGAL INFORMATION</span>
+        <span>WEBSITE INFORMATION</span>
         <h1>Terms & Conditions</h1>
-        <p>
-          Shivam Online Hub की website और services का उपयोग करने से पहले
-          इन terms को ध्यान से पढ़ें।
-        </p>
+        <p>Please read these basic terms before using this website or requesting assistance.</p>
       </section>
-
       <section className="legal-content">
-
-        <div className="legal-card">
-          <h2>1. Acceptance of Terms</h2>
-          <p>
-            Shivam Online Hub की website का उपयोग करके आप इन Terms &
-            Conditions को समझने और स्वीकार करने के लिए सहमत होते हैं।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>2. Our Services</h2>
-          <p>
-            Shivam Online Hub एक Jan Suvidha Kendra के रूप में विभिन्न
-            online forms, digital services और government-related
-            assistance उपलब्ध कराने का प्रयास करता है।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>3. User Information</h2>
-          <p>
-            Service लेते समय user द्वारा दी गई information सही और
-            complete होनी चाहिए। गलत information के कारण होने वाली
-            समस्या के लिए user स्वयं जिम्मेदार हो सकता है।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>4. Government Services</h2>
-          <p>
-            Government services और applications के final approval,
-            rejection, processing time या decision का अधिकार संबंधित
-            government department या authority के पास होता है।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>5. Service Availability</h2>
-          <p>
-            कुछ services government portals, third-party platforms,
-            internet connection या technical issues पर निर्भर हो सकती
-            हैं। इसलिए हर service की continuous availability की guarantee
-            नहीं दी जा सकती।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>6. External Links</h2>
-          <p>
-            Website पर उपलब्ध external links third-party websites की ओर
-            ले जा सकते हैं। उन websites के content या policies के लिए
-            Shivam Online Hub जिम्मेदार नहीं है।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>7. Changes to Services</h2>
-          <p>
-            Services, information या website content को आवश्यकता के
-            अनुसार बिना prior notice के update या modify किया जा सकता है।
-          </p>
-        </div>
-
-        <div className="legal-card">
-          <h2>8. Contact</h2>
-          <p>
-            किसी भी प्रश्न या सहायता के लिए हमारी
-            <Link href="/contact"> Contact Us </Link>
-            page पर जाएँ।
-          </p>
-        </div>
-
+        <div className="legal-card"><h2>1. Website purpose</h2><p>This website provides information about the service categories offered by Shivam Online Hub – Jan Suvidha Kendra and ways to contact the service centre. A listing on this website does not guarantee that a particular service is available at the time of your enquiry.</p></div>
+        <div className="legal-card"><h2>2. Enquiries and service requests</h2><p>Submitting an enquiry or contacting us does not by itself complete an application or confirm a booking. The service, required documents, availability and applicable charges should be discussed and confirmed before work begins.</p></div>
+        <div className="legal-card"><h2>3. Correct information</h2><p>Please check the information and documents you provide before an application is submitted. Incorrect or incomplete details may lead to delays, rejection or other issues with the relevant portal or authority.</p></div>
+        <div className="legal-card"><h2>4. Government and third-party decisions</h2><p>Government departments and other relevant authorities control their own eligibility rules, fees, processing times and final decisions. Shivam Online Hub cannot guarantee approval or a particular result.</p></div>
+        <div className="legal-card"><h2>5. Service availability</h2><p>Some work depends on government portals, banks, payment providers, internet access and other third-party systems. Service availability may therefore change or be interrupted.</p></div>
+        <div className="legal-card"><h2>6. Website content and external links</h2><p>We aim to keep the information on this website useful, but official requirements can change. Check the relevant official source where necessary. External websites are governed by their own terms and policies.</p></div>
+        <div className="legal-card"><h2>7. Contact</h2><p>For questions about a service or these terms, please <Link href="/contact">contact Shivam Online Hub</Link>.</p></div>
       </section>
-
-      <div className="legal-back">
-        <Link href="/">← Back to Home</Link>
-      </div>
+      <div className="legal-back"><Link href="/">← Back to Home</Link></div>
     </main>
   );
 }
