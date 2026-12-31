@@ -86,6 +86,25 @@ export default function Home() {
 
       <div className="v2-updates-wrap"><UpdatesSection /></div>
 
+      <section className="soh-help-section" aria-labelledby="soh-help-title">
+        <div className="soh-help-heading">
+          <p className="soh-overline">BEFORE YOU VISIT</p>
+          <h2 id="soh-help-title">A few useful things to know</h2>
+          <p>Get the basic information before starting an application or visiting the service centre.</p>
+        </div>
+        <div className="soh-help-grid">
+          <article><span>01</span><h3>Keep your documents ready</h3><p>Requirements vary by service. Contact us first to confirm which documents or details are needed for your request.</p></article>
+          <article><span>02</span><h3>Ask about charges first</h3><p>Any applicable service or portal charges can vary. Please confirm the amount before proceeding with a service.</p></article>
+          <article><span>03</span><h3>Final approval is not in our hands</h3><p>Government applications and certificates are decided by the relevant department or authority.</p></article>
+        </div>
+        <div className="soh-faq">
+          <div><p className="soh-overline">COMMON QUESTIONS</p><h2>Need a little more clarity?</h2></div>
+          <details><summary>How do I enquire about a service?</summary><p>Open the Contact page, fill in the enquiry form and continue to WhatsApp. You can also call the service centre directly.</p></details>
+          <details><summary>What are the working hours?</summary><p>Shivam Online Hub is open from 9:00 AM to 10:00 PM.</p></details>
+          <details><summary>Are all applications guaranteed to be approved?</summary><p>No. Approval, rejection and processing time are decided by the concerned department or portal. We can provide assistance with the application process.</p></details>
+        </div>
+      </section>
+
       <section className="soh-contact-band">
         <div><p className="soh-overline">SHIVAM ONLINE HUB</p><h2>Need assistance with an online service?</h2><p>Send an enquiry to discuss the service and the documents or information you may need.</p></div>
         <Link href="/contact">Contact the service centre <span>→</span></Link>
