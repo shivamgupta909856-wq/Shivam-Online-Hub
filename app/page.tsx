@@ -66,24 +66,22 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="v2-hero-art" aria-label="Online service portal illustration">
-          <div className="v2-art-orbit v2-orbit-one" />
-          <div className="v2-art-orbit v2-orbit-two" />
-          <div className="v2-dashboard-card">
-            <div className="v2-dashboard-top"><span>SHIVAM ONLINE HUB</span><span className="v2-dashboard-status">● ONLINE SERVICES</span></div>
-            <div className="v2-dashboard-heading">How can we help today?</div>
-            <div className="v2-dashboard-search"><span>⌕</span> Search a service <kbd>⌘ K</kbd></div>
-            <div className="v2-dashboard-tiles">
-              <div><span>🪪</span><b>Identity</b><small>Aadhaar · PAN</small></div>
-              <div><span>📄</span><b>Applications</b><small>Forms · Jobs</small></div>
-              <div><span>🏛️</span><b>Government</b><small>Cards · Schemes</small></div>
-              <div><span>🎓</span><b>Education</b><small>Admission · Exams</small></div>
-            </div>
-            <div className="v2-dashboard-foot"><span className="v2-foot-check">✓</span><span>Helpful guidance for your online work</span></div>
+        <aside className="v2-business-panel" aria-label="Shivam Online Hub service information">
+          <div className="v2-business-panel-head">
+            <div className="v2-business-mark">SOH</div>
+            <div><strong>Shivam Online Hub</strong><small>Jan Suvidha Kendra</small></div>
           </div>
-          <div className="v2-float-chip v2-chip-top"><span>✓</span> Simple process</div>
-          <div className="v2-float-chip v2-chip-bottom"><span>✦</span> Digital assistance</div>
-        </div>
+          <div className="v2-business-panel-rule" />
+          <span className="v2-business-label">YOUR LOCAL DIGITAL SERVICE DESK</span>
+          <h2>Online services, with clear guidance.</h2>
+          <p>Get assistance with applications, identity services, certificates, education and everyday digital work.</p>
+          <div className="v2-business-points">
+            <div><span>01</span><strong>Application support</strong><small>Forms and registrations</small></div>
+            <div><span>02</span><strong>Citizen services</strong><small>Documents and certificates</small></div>
+            <div><span>03</span><strong>Digital assistance</strong><small>Online tasks and payments</small></div>
+          </div>
+          <Link href="/contact" className="v2-business-contact">Discuss your requirement <span>→</span></Link>
+        </aside>
       </section>
 
       <section className="v2-quick-strip" aria-label="Service information">
