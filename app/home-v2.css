@@ -403,3 +403,190 @@ html[data-theme="dark"] .v2-cta { background: linear-gradient(120deg, #39313F, #
 .premium-footer .footer-line { background: var(--soh-border) !important; }
 .premium-footer .footer-glow { background: radial-gradient(circle, rgba(107,88,124,.10), transparent 68%) !important; }
 html[data-theme="dark"] .premium-footer { background: #252129 !important; }
+
+
+/* =========================================================
+   BUSINESS REDESIGN — CLEAN, FLAT, PROFESSIONAL
+   No 3D props, AI-style glows, floating decorations or splash.
+   ========================================================= */
+html, body {
+  background: var(--soh-page) !important;
+  color: var(--soh-ink) !important;
+}
+body::before, body::after { display: none !important; }
+.site-content, .v2-home { position: relative; z-index: 1; }
+.v2-home {
+  padding-top: 34px !important;
+  overflow: clip !important;
+}
+.v2-hero {
+  min-height: 0 !important;
+  padding: 68px 0 58px !important;
+  grid-template-columns: 1.05fr .95fr !important;
+  gap: 64px !important;
+}
+.v2-hero h1 {
+  font-size: clamp(40px, 5vw, 62px) !important;
+  letter-spacing: -2.2px !important;
+  line-height: 1.1 !important;
+  font-weight: 800 !important;
+}
+.v2-eyebrow, .v2-section-kicker {
+  letter-spacing: 1.15px !important;
+  font-size: 10px !important;
+}
+.v2-live-dot { box-shadow: none !important; }
+.v2-hero-description { font-size: 16px !important; line-height: 1.75 !important; }
+.v2-button { border-radius: 7px !important; box-shadow: none !important; }
+.v2-button:hover { transform: none !important; }
+.v2-button-primary { background: #6B587C !important; }
+.v2-button-secondary, .v2-button-outline {
+  background: var(--soh-surface) !important;
+  border-color: var(--soh-border) !important;
+}
+.v2-trust-row { margin-top: 35px !important; }
+.v2-trust-row strong { font-size: 15px !important; }
+.v2-trust-row span { font-size: 10px !important; }
+
+/* Replace the 3D/AI-looking hero art with a flat business information panel. */
+.v2-business-panel {
+  width: 100%;
+  max-width: 475px;
+  justify-self: end;
+  padding: 30px;
+  background: var(--soh-surface);
+  border: 1px solid var(--soh-border);
+  border-top: 4px solid var(--soh-primary);
+  border-radius: 9px;
+  box-shadow: 0 8px 28px rgba(44,40,48,.055);
+}
+.v2-business-panel-head { display:flex; align-items:center; gap:13px; }
+.v2-business-mark {
+  width:48px; height:48px; display:grid; place-items:center;
+  background:#6B587C; color:#fff; border-radius:6px;
+  font-size:13px; font-weight:850; letter-spacing:.5px;
+}
+.v2-business-panel-head div:last-child { display:flex; flex-direction:column; gap:4px; }
+.v2-business-panel-head strong { color:var(--soh-ink); font-size:15px; }
+.v2-business-panel-head small { color:var(--soh-muted); font-size:11px; }
+.v2-business-panel-rule { height:1px; background:var(--soh-border); margin:23px 0; }
+.v2-business-label { color:var(--soh-primary); font-size:9px; font-weight:850; letter-spacing:1.2px; }
+.v2-business-panel h2 { margin:12px 0 9px; color:var(--soh-ink); font-size:25px; line-height:1.25; letter-spacing:-.5px; }
+.v2-business-panel > p { margin:0; color:var(--soh-muted); font-size:12px; line-height:1.75; }
+.v2-business-points { display:grid; gap:0; margin-top:22px; border-top:1px solid var(--soh-border); }
+.v2-business-points div { display:grid; grid-template-columns:34px 1fr; column-gap:10px; padding:13px 0; border-bottom:1px solid var(--soh-border); }
+.v2-business-points div > span { grid-row:span 2; color:var(--soh-primary); font-size:10px; font-weight:850; padding-top:2px; }
+.v2-business-points strong { color:var(--soh-ink); font-size:11px; }
+.v2-business-points small { margin-top:3px; color:var(--soh-muted); font-size:10px; }
+.v2-business-contact {
+  display:flex; justify-content:space-between; align-items:center;
+  margin-top:20px; padding:13px 15px; border-radius:6px;
+  background:#6B587C; color:#fff !important; font-size:11px; font-weight:800;
+}
+.v2-business-contact span { font-size:17px; }
+
+/* Remove orbit, dashboard mockup and floating visual styles if any remain. */
+.v2-hero-art, .v2-art-orbit, .v2-dashboard-card, .v2-float-chip { display:none !important; }
+
+/* Business-style directory and sections: simple borders, no lift/glow. */
+.v2-quick-strip {
+  border-radius:8px !important;
+  box-shadow:none !important;
+  padding:20px 24px !important;
+}
+.v2-section { padding-top:78px !important; }
+.v2-section-heading h2 { font-size:clamp(28px,3.4vw,39px) !important; letter-spacing:-1px !important; }
+.v2-service-search { border-radius:7px !important; box-shadow:none !important; }
+.v2-service-card, .v2-highlight-card {
+  border-radius:7px !important;
+  box-shadow:none !important;
+  transition:border-color .18s ease, background-color .18s ease !important;
+}
+.v2-service-card:hover { transform:none !important; border-color:var(--soh-primary) !important; box-shadow:none !important; }
+.v2-service-icon, .v2-highlight-icon { border-radius:6px !important; }
+.v2-highlight-card { padding:23px !important; }
+.v2-cta {
+  border-radius:8px !important;
+  background:#4A3D55 !important;
+  box-shadow:none !important;
+  animation:none !important;
+}
+.v2-cta h2, .v2-cta p, .v2-cta .v2-section-kicker { color:#fff !important; }
+.v2-cta .v2-button-light { background:#fff !important; color:#4A3D55 !important; }
+
+/* Consistent flat styling for all existing internal pages. */
+.home-page, .services-page, .about-page, .contact-page, .service-detail-page {
+  animation:none !important; filter:none !important;
+}
+.home-page h1, .home-page h2, .home-page h3,
+.services-page h1, .services-page h2, .services-page h3,
+.about-page h1, .about-page h2, .about-page h3,
+.contact-page h1, .contact-page h2, .contact-page h3,
+.service-detail-page h1, .service-detail-page h2, .service-detail-page h3 {
+  animation:none !important;
+}
+.home-service-card:hover, .why-home-card:hover, .service-premium-card:hover,
+.service-detail-card:hover, .service-card:hover {
+  transform:none !important;
+  filter:none !important;
+  box-shadow:0 8px 24px rgba(44,40,48,.07) !important;
+  border-color:var(--soh-primary) !important;
+}
+.home-service-card, .why-home-card, .service-premium-card,
+.service-detail-card, .service-card, .about-card, .contact-info-card,
+.contact-form, .mini-service {
+  border-radius:8px !important;
+  box-shadow:0 4px 18px rgba(44,40,48,.045) !important;
+}
+.home-service-card:hover .service-icon, .service-premium-card:hover .service-big-icon {
+  transform:none !important; filter:none !important;
+}
+.hero-orb, .floating-card, .hero-badge, .services-badge, .about-tag,
+.home-cta, .services-cta {
+  animation:none !important;
+}
+.primary-btn:hover, .secondary-btn:hover, .services-cta-button:hover,
+.service-action:hover {
+  transform:none !important; filter:none !important; box-shadow:none !important;
+}
+.tech-background, .background-grid, .background-glow, .floating-monitor,
+.floating-keyboard, .floating-cpu, .floating-printer, .tech-circle, .particles {
+  display:none !important;
+}
+.premium-footer {
+  box-shadow:none !important;
+  border-radius:0 !important;
+}
+.premium-footer .footer-glow { display:none !important; }
+
+/* Keep scroll reveal restrained: a small fade and short movement only. */
+.scroll-reveal {
+  transform:translate3d(0,14px,0) !important;
+  filter:none !important;
+  transition:opacity .42s ease, transform .42s ease !important;
+}
+.scroll-reveal.is-visible { transform:translate3d(0,0,0) !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; }
+}
+@media (max-width: 900px) {
+  .v2-hero { grid-template-columns:1fr !important; gap:32px !important; padding:48px 0 !important; }
+  .v2-business-panel { justify-self:start; max-width:100%; }
+}
+@media (max-width: 700px) {
+  .v2-home { padding:22px 16px 55px !important; }
+  .v2-hero { padding:38px 0 34px !important; }
+  .v2-hero h1 { font-size:clamp(37px,10vw,52px) !important; letter-spacing:-1.8px !important; }
+  .v2-hero-description { font-size:14px !important; }
+  .v2-trust-row { gap:12px !important; flex-wrap:wrap; }
+  .v2-trust-row i { display:none; }
+  .v2-business-panel { padding:21px !important; }
+  .v2-quick-strip { grid-template-columns:1fr !important; gap:14px !important; padding:17px !important; }
+  .v2-quick-strip div + div { padding:13px 0 0 !important; border-left:0 !important; border-top:1px solid var(--soh-border); }
+  .v2-section { padding-top:60px !important; }
+  .v2-section-heading { align-items:flex-start !important; flex-direction:column !important; gap:12px !important; }
+  .v2-service-grid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:10px !important; }
+  .v2-service-card { min-height:190px !important; padding:14px !important; }
+  .v2-highlight-grid { grid-template-columns:1fr !important; }
+  .v2-cta { padding:25px !important; }
+}
