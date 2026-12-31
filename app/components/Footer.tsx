@@ -9,13 +9,9 @@ export default function Footer() {
             <span className="footer-logo-frame">
               <img src="/shivam-online-hub-logo.svg" alt="Shivam Online Hub official logo" />
             </span>
-            <span><strong>Shivam Online Hub</strong><small>Digital Service Centre</small></span>
+            <span><strong>Shivam Online Hub</strong><small>Jan Suvidha Kendra</small></span>
           </Link>
-          <p>Your trusted local destination for online applications, government services and everyday digital assistance.</p>
-          <div className="footer-social-links">
-            <a href="https://www.facebook.com/profile.php?id=100083713851147" target="_blank" rel="noreferrer">Facebook ↗</a>
-            <a href="https://www.instagram.com/official_shivam_agrahari_2" target="_blank" rel="noreferrer">Instagram ↗</a>
-          </div>
+          <p>Online applications, government services and everyday digital assistance from one local service centre.</p>
         </div>
         <div className="footer-link-group">
           <h3>Explore</h3>
@@ -36,6 +32,7 @@ export default function Footer() {
           <a href="tel:+919098569757">+91 90985 69757</a>
           <a href="mailto:shivamonlinehubofficial@gmail.com">shivamonlinehubofficial@gmail.com</a>
           <p>Gram Post Pondi, Block Majhauli, District Sidhi, Madhya Pradesh, India</p>
+          <p>Working hours: 9:00 AM – 10:00 PM</p>
           <Link className="footer-contact-cta" href="/contact">Talk to our team ↗</Link>
         </div>
       </div>
