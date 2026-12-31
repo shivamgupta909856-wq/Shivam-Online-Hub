@@ -39,14 +39,14 @@ export default function Home() {
         <div className="soh-hero-copy">
           <p className="soh-overline">SHIVAM ONLINE HUB <span>/</span> JAN SUVIDHA KENDRA</p>
           <h1>Online services.<br /><em>Personal assistance.</em></h1>
-          <p className="soh-hero-lead">A local digital service centre for online applications, registrations, certificates and essential citizen services.</p>
+          <p className="soh-hero-lead">A local service centre in Pondi for help with online applications, registrations, certificates and everyday digital tasks.</p>
           <div className="soh-hero-links">
             <Link href="/services" className="soh-primary-link">View services <span>→</span></Link>
             <Link href="/contact" className="soh-secondary-link">Contact the centre</Link>
           </div>
           <div className="soh-business-facts">
             <div><strong>17</strong><span>Service categories</span></div>
-            <div><strong>01</strong><span>Service destination</span></div>
+            <div><strong>Local</strong><span>Service centre</span></div>
             <div><strong>Direct</strong><span>Enquiry & assistance</span></div>
           </div>
         </div>
@@ -55,7 +55,7 @@ export default function Home() {
           <div className="soh-identity-rule" />
           <p className="soh-overline">DIGITAL SERVICE CENTRE</p>
           <h2>Shivam Online Hub</h2>
-          <p>Application support and digital assistance for individuals, students and families.</p>
+          <p>Help with online forms, registrations, certificates and digital services.</p>
           <div className="soh-identity-meta"><span><strong>Location:</strong> Gram Post Pondi, Block Majhauli, Sidhi</span><span><strong>Hours:</strong> 9:00 AM – 10:00 PM</span><span><strong>Call:</strong> +91 90985 69757</span></div>
           <Link href="/contact">Make an enquiry <span>→</span></Link>
         </aside>
@@ -74,7 +74,7 @@ export default function Home() {
         </div>
         <label className="soh-search"><span>Search</span><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Enter a service name..." aria-label="Search services" />{search && <button type="button" onClick={() => setSearch("")}>Clear</button>}</label>
         <div className="soh-service-list">
-          {filteredServices.map((service) => <Link href="/services" className="soh-service-row" key={service.title}>
+          {filteredServices.map((service) => <Link href={`/contact?service=${encodeURIComponent(service.title)}`} className="soh-service-row" key={service.title}>
             <span className="soh-service-code">{service.code}</span>
             <span className="soh-service-info"><strong>{service.title}</strong><small>{service.text}</small></span>
             <span className="soh-service-type">{service.category}</span>
