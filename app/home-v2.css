@@ -590,3 +590,39 @@ body::before, body::after { display: none !important; }
   .v2-highlight-grid { grid-template-columns:1fr !important; }
   .v2-cta { padding:25px !important; }
 }
+
+
+/* OFFICIAL BRAND LOGO + TYPOGRAPHIC SERVICE MARKS */
+.v2-navbar-logo img {
+  width: 54px !important;
+  height: 54px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+.v2-service-icon, .v2-highlight-icon {
+  width: auto !important;
+  min-width: 42px !important;
+  height: 38px !important;
+  padding: 0 8px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid var(--soh-border) !important;
+  border-radius: 4px !important;
+  background: var(--soh-soft) !important;
+  color: var(--soh-primary) !important;
+  font-size: 9px !important;
+  font-weight: 850 !important;
+  letter-spacing: .35px !important;
+}
+.v2-service-card, .v2-highlight-card { background: var(--soh-surface) !important; }
+.v2-hero h1 span, .v2-section-heading h2 span { color: var(--soh-primary) !important; }
+.v2-cta { background: var(--soh-primary-deep) !important; }
+.v2-business-mark { display:none !important; }
+.v2-business-panel-head { min-height:54px; padding-left:64px; position:relative; }
+.v2-business-panel-head::before {
+  content:""; position:absolute; left:0; top:0; width:54px; height:54px;
+  background-image:url("/shivam-online-hub-logo.svg");
+  background-size:contain; background-repeat:no-repeat; background-position:center;
+}
