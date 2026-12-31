@@ -13772,3 +13772,9 @@ html[data-theme="dark"] .site-header { background:rgba(33,30,36,.96)!important; 
 html[data-theme="dark"] .service-v2-card,html[data-theme="dark"] .contact-form-panel,html[data-theme="dark"] .contact-detail-card { background:var(--white)!important; }
 html[data-theme="dark"] .about-principles { background:var(--white)!important; }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+
+
+/* Final font lock: prevent any legacy component rule from restoring Arial or display-serif fonts. */
+html,body,body *,button,input,textarea,select {
+  font-family:Inter,"Segoe UI Variable","Segoe UI",Aptos,"Helvetica Neue",sans-serif!important;
+}
