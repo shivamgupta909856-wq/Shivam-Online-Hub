@@ -56,6 +56,7 @@ export default function Home() {
           <p className="soh-overline">DIGITAL SERVICE CENTRE</p>
           <h2>Shivam Online Hub</h2>
           <p>Application support and digital assistance for individuals, students and families.</p>
+          <div className="soh-identity-meta"><span><strong>Location:</strong> Gram Post Pondi, Block Majhauli, Sidhi</span><span><strong>Hours:</strong> 9:00 AM – 10:00 PM</span><span><strong>Call:</strong> +91 90985 69757</span></div>
           <Link href="/contact">Make an enquiry <span>→</span></Link>
         </aside>
       </section>
