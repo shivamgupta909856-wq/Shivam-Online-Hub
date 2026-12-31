@@ -5,6 +5,7 @@ import Navbar from "./components/Navbar";
 import TechBackground from "./components/TechBackground";
 import Footer from "./components/Footer";
 import LoadingScreen from "./components/LoadingScreen";
+import ScrollReveal from "./components/ScrollReveal";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shivam-online-hub-gdxf.vercel.app"),
@@ -58,6 +59,7 @@ export default function RootLayout({
         <LoadingScreen />
         <TechBackground />
         <Navbar />
+        <ScrollReveal />
         <main className="site-content">{children}</main>
         <Footer />
       </body>
