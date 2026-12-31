@@ -21,7 +21,7 @@ const services = [
   { code: "INC", title: "Income Certificate", text: "Income certificate application and document assistance.", category: "Certificates" },
   { code: "CASTE", title: "Caste Certificate", text: "Caste certificate application and document assistance.", category: "Certificates" },
   { code: "SAMAGRA", title: "Samagra ID", text: "Samagra ID registration, correction and assistance.", category: "Government" },
-  { code: "BANK", title: "Bank Account Services", text: "Digital banking and account-related assistance.", category: "Payments" },
+  { code: "BANK", title: "Banking Assistance", text: "Digital banking and account-related assistance.", category: "Payments" },
 ];
 
 export default function Home() {
