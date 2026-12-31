@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="footer-logo">
             <div className="footer-logo-box">
               <img
-                src="/logo2.png"
+                src="/shivam-online-hub-logo.svg"
                 alt="Shivam Online Hub"
               />
             </div>
@@ -126,7 +126,7 @@ export default function Footer() {
           <h4>Get In Touch</h4>
 
           <div className="footer-contact-item">
-            <span>📍</span>
+            <span>ADDRESS</span>
             <p>
               Shivam Online Hub<br />
               Jan Suvidha Kendra
@@ -134,7 +134,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-contact-item">
-            <span>💬</span>
+            <span>ENQUIRY</span>
             <p>
               Online Service &<br />
               Digital Support
