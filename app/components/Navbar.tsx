@@ -45,7 +45,7 @@ export default function Navbar() {
 
         <div className="v2-navbar-actions">
           <button type="button" className="v2-theme-toggle" onClick={toggleTheme} aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"} title={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}>
-            <span aria-hidden="true">{theme === "light" ? "☾" : "☀"}</span>
+            <span aria-hidden="true">{theme === "light" ? "DARK" : "LIGHT"}</span>
             <small>{theme === "light" ? "Dark" : "Light"}</small>
           </button>
           <button type="button" className={`navbar-toggle ${menuOpen ? "active" : ""}`} onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation menu" aria-expanded={menuOpen}>
@@ -59,7 +59,7 @@ export default function Navbar() {
         <Link href="/services" onClick={closeMenu}>Services</Link>
         <Link href="/about" onClick={closeMenu}>About</Link>
         <Link href="/contact" onClick={closeMenu}>Contact</Link>
-        <button type="button" className="v2-mobile-theme" onClick={toggleTheme}>{theme === "light" ? "☾ Switch to dark theme" : "☀ Switch to light theme"}</button>
+        <button type="button" className="v2-mobile-theme" onClick={toggleTheme}>{theme === "light" ? "Switch to dark theme" : "Switch to light theme"}</button>
       </div>
     </nav>
   );
