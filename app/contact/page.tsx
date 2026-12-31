@@ -42,7 +42,7 @@ ${message}`;
           <p className="contact-intro">Choose the easiest way to reach Shivam Online Hub. We’ll guide you towards the right service.</p>
           <a className="contact-detail-card" href="tel:+919098569757"><span className="contact-detail-icon">↗</span><span><small>CALL US</small><strong>+91 90985 69757</strong><em>Speak with us directly</em></span></a>
           <a className="contact-detail-card" href="https://wa.me/919098569757" target="_blank" rel="noreferrer"><span className="contact-detail-icon">◉</span><span><small>WHATSAPP</small><strong>Start a conversation</strong><em>Send your service enquiry</em></span></a>
-          <a className="contact-detail-card" href={`mailto:${email}`}><span className="contact-detail-icon">✉</span><span><small>EMAIL</small><strong>{email}</strong><em>Write to our team</em></span></a>
+          <a className="contact-detail-card" href={`mailto:${email}`}><span className="contact-detail-icon">@</span><span><small>EMAIL</small><strong>{email}</strong><em>Write to our team</em></span></a>
           <a className="contact-detail-card" href="https://www.google.com/maps/search/?api=1&query=Gram+Post+Pondi+Block+Majhauli+District+Sidhi+Madhya+Pradesh" target="_blank" rel="noreferrer"><span className="contact-detail-icon">⌖</span><span><small>VISIT / FIND US</small><strong>Gram Post Pondi</strong><em>Block Majhauli, District Sidhi, Madhya Pradesh · Open map ↗</em></span></a>
         </div>
 
