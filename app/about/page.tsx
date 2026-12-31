@@ -11,7 +11,7 @@ export default function AboutPage() {
       </section>
 
       <section className="about-story-layout section-wrap">
-        <div className="about-logo-panel reveal-on-scroll"><div className="about-logo-paper"><img src="/logo2.png" alt="Shivam Online Hub official logo" /></div><span>YOUR LOCAL DIGITAL SERVICE CENTRE</span></div>
+        <div className="about-logo-panel reveal-on-scroll"><div className="about-logo-paper"><img src="/shivam-online-hub-logo.svg" alt="Shivam Online Hub official logo" /></div><span>YOUR LOCAL DIGITAL SERVICE CENTRE</span></div>
         <div className="about-story-copy reveal-on-scroll"><span className="section-kicker">OUR STORY</span><h2>Built around making online work <em>more approachable.</em></h2><p>Shivam Online Hub is a local Jan Suvidha Kendra created to bring a range of digital and online assistance together in one convenient place.</p><p>From application forms and certificates to education-related work and everyday digital services, our focus is to offer clear information, practical guidance and personal assistance.</p><p>We want every visitor to understand the process and feel more confident about the next step.</p><Link href="/contact" className="text-link">Connect with us <span>↗</span></Link></div>
       </section>
 
