@@ -2,9 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./home-v2.css";
 import Navbar from "./components/Navbar";
-import TechBackground from "./components/TechBackground";
 import Footer from "./components/Footer";
-import LoadingScreen from "./components/LoadingScreen";
 import ScrollReveal from "./components/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -56,8 +54,6 @@ export default function RootLayout({
   return (
     <html lang="en" data-theme="light">
       <body>
-        <LoadingScreen />
-        <TechBackground />
         <Navbar />
         <ScrollReveal />
         <main className="site-content">{children}</main>
