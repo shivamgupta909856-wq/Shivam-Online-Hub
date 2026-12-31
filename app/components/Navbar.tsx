@@ -29,7 +29,7 @@ export default function Navbar() {
     <nav className="navbar v2-navbar">
       <div className="navbar-inner v2-navbar-inner">
         <Link href="/" className="navbar-logo v2-navbar-logo" onClick={closeMenu}>
-          <img src="/logo2.png" alt="Shivam Online Hub" />
+          <img src="/shivam-online-hub-logo.svg" alt="Shivam Online Hub" />
           <div className="navbar-brand">
             <strong>Shivam <span>Online Hub</span></strong>
             <small>Jan Suvidha Kendra</small>
