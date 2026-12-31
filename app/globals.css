@@ -13429,3 +13429,22 @@ button:active,
     display: block !important;
   }
 }
+
+/* PROFESSIONAL SITE-WIDE TYPOGRAPHY */
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+html, body, button, input, textarea, select {
+  font-family: "Segoe UI Variable", "Segoe UI", "Aptos", "Helvetica Neue", Arial, sans-serif !important;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+body { font-size: 15px; line-height: 1.6; }
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Segoe UI Variable", "Segoe UI", "Aptos", "Helvetica Neue", Arial, sans-serif !important;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+button, input, textarea, select { letter-spacing: inherit; }
