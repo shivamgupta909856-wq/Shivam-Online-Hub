@@ -46,8 +46,8 @@ export default function Home() {
           </div>
           <div className="soh-business-facts">
             <div><strong>17</strong><span>Service categories</span></div>
-            <div><strong>Local</strong><span>Service centre</span></div>
-            <div><strong>Direct</strong><span>Enquiry & assistance</span></div>
+            <div><strong>Pondi</strong><span>Location</span></div>
+            <div><strong>9 AM–10 PM</strong><span>Working hours</span></div>
           </div>
         </div>
         <aside className="soh-hero-identity">
