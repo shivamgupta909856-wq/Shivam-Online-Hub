@@ -724,3 +724,45 @@ html[data-theme="dark"] .soh-contact-band > a { color:#211E24; background:#B8A7C
   .soh-identity-brand { min-height: 64px; }
   .soh-identity-brand img { width: 64px; height: 64px; }
 }
+
+
+/* V2.3 — clearer information architecture, responsive help section and accessibility */
+html, body, button, input, textarea, select {
+  font-family: Inter, "Segoe UI Variable", "Segoe UI", Arial, sans-serif !important;
+}
+html { scroll-padding-top: 92px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--v2-blue-bright) !important;
+  outline-offset: 3px;
+}
+.soh-help-section { max-width:1180px; margin:78px auto 0; padding:0 0 8px; }
+.soh-help-heading { max-width:660px; margin-bottom:25px; }
+.soh-help-heading h2,.soh-faq h2 { margin:9px 0 7px; color:var(--soh-ink); font-size:clamp(27px,3.5vw,36px); line-height:1.15; letter-spacing:-1.2px; }
+.soh-help-heading > p:last-child { margin:0; color:var(--soh-muted); font-size:13px; line-height:1.75; }
+.soh-help-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border:1px solid var(--soh-border); background:var(--soh-surface); }
+.soh-help-grid article { padding:24px; }
+.soh-help-grid article + article { border-left:1px solid var(--soh-border); }
+.soh-help-grid article > span { color:var(--soh-primary); font-size:10px; font-weight:800; letter-spacing:1px; }
+.soh-help-grid h3 { margin:13px 0 8px; color:var(--soh-ink); font-size:15px; letter-spacing:-.2px; }
+.soh-help-grid p { margin:0; color:var(--soh-muted); font-size:12px; line-height:1.75; }
+.soh-faq { display:grid; grid-template-columns:.8fr 1.2fr; gap:0 48px; margin-top:54px; padding-top:30px; border-top:1px solid var(--soh-border); }
+.soh-faq > div { grid-row:span 3; }
+.soh-faq details { border-bottom:1px solid var(--soh-border); }
+.soh-faq summary { position:relative; padding:15px 26px 15px 0; color:var(--soh-ink); font-size:13px; font-weight:700; cursor:pointer; list-style:none; }
+.soh-faq summary::-webkit-details-marker { display:none; }
+.soh-faq summary::after { content:"+"; position:absolute; right:2px; top:12px; color:var(--soh-primary); font-size:19px; font-weight:400; }
+.soh-faq details[open] summary::after { content:"−"; }
+.soh-faq details p { margin:0; padding:0 25px 16px 0; color:var(--soh-muted); font-size:12px; line-height:1.75; }
+.services-important-note { max-width:760px; margin:16px 0 0; padding:13px 16px; border-left:3px solid var(--soh-primary); background:var(--soh-soft); color:var(--soh-muted); font-size:12px; line-height:1.7; }
+.footer-link-group a:focus-visible { outline-offset:4px; }
+@media(max-width:760px) {
+ .soh-help-section { margin-top:55px; }
+ .soh-help-grid { grid-template-columns:1fr; }
+ .soh-help-grid article { padding:19px; }
+ .soh-help-grid article + article { border-left:0; border-top:1px solid var(--soh-border); }
+ .soh-faq { grid-template-columns:1fr; gap:14px; margin-top:38px; }
+ .soh-faq > div { grid-row:auto; }
+}
+@media(prefers-reduced-motion:reduce) {
+ html { scroll-behavior:auto; }
+}
