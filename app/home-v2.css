@@ -712,3 +712,15 @@ html[data-theme="dark"] .soh-contact-band > a { color:#211E24; background:#B8A7C
 .soh-business-home a { text-decoration:none; }
 .soh-business-home h1, .soh-business-home h2, .soh-business-home h3 { letter-spacing:-.025em; }
 .soh-navbar-actions .v2-theme-toggle { font-size:11px; }
+
+
+/* Compact brand mark and verified business details */
+.soh-identity-brand { min-height: 78px; justify-content: flex-start; }
+.soh-identity-brand img { width: 76px; height: 76px; object-position: left center; }
+.soh-identity-rule { margin: 15px 0 20px; }
+.soh-hero-identity .soh-identity-meta { display: grid; gap: 8px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--soh-border); color: var(--soh-muted); font-size: 11px; line-height: 1.6; }
+.soh-hero-identity .soh-identity-meta strong { color: var(--soh-ink); font-weight: 700; }
+@media (max-width: 760px) {
+  .soh-identity-brand { min-height: 64px; }
+  .soh-identity-brand img { width: 64px; height: 64px; }
+}
