@@ -5,104 +5,76 @@ import { useMemo, useState } from "react";
 import UpdatesSection from "@/components/UpdatesSection";
 
 const services = [
-  { code: "ID", title: "Aadhaar Services", text: "Aadhaar-related online services and application assistance.", category: "Identity" },
-  { code: "PAN", title: "PAN Card Services", text: "New PAN applications, corrections and related assistance.", category: "Identity" },
-  { code: "FORM", title: "Online Forms", text: "Admission, vacancy, scholarship and other online forms.", category: "Applications" },
-  { code: "GOV", title: "Government Services", text: "Help with government schemes, certificates and applications.", category: "Government" },
-  { code: "EDU", title: "Education Services", text: "Admission, examination and scholarship assistance.", category: "Education" },
-  { code: "JOB", title: "Job & Vacancy Forms", text: "Government and private recruitment application assistance.", category: "Applications" },
-  { code: "TRAVEL", title: "Railway Services", text: "Railway ticket booking assistance and travel services.", category: "Travel" },
-  { code: "BILL", title: "Bill Payment", text: "Electricity, mobile and other online bill payment assistance.", category: "Payments" },
-  { code: "PRINT", title: "Digital & Print Services", text: "Printing, scanning and document preparation.", category: "Digital" },
-  { code: "E-SHRAM", title: "E-Shram Card", text: "E-Shram registration and related online assistance.", category: "Government" },
-  { code: "AYUSH", title: "Ayushman Card", text: "Ayushman Card application and eligibility assistance.", category: "Government" },
-  { code: "PM", title: "PM Kisan", text: "PM Kisan registration and related online services.", category: "Government" },
-  { code: "MSME", title: "Udyam Registration", text: "Udyam Registration and MSME-related assistance.", category: "Business" },
-  { code: "INC", title: "Income Certificate", text: "Income certificate application and document assistance.", category: "Certificates" },
-  { code: "CASTE", title: "Caste Certificate", text: "Caste certificate application and document assistance.", category: "Certificates" },
-  { code: "SAMAGRA", title: "Samagra ID", text: "Samagra ID registration, correction and assistance.", category: "Government" },
-  { code: "BANK", title: "Banking Assistance", text: "Digital banking and account-related assistance.", category: "Payments" },
+  ["01", "Aadhaar Services", "Identity", "Aadhaar-related online requests and application assistance."],
+  ["02", "PAN Card Services", "Identity", "New PAN applications, corrections and related assistance."],
+  ["03", "Online Forms", "Applications", "Admission, vacancy, scholarship and other online forms."],
+  ["04", "Government Services", "Citizen services", "Online government services, schemes and applications."],
+  ["05", "Education Services", "Education", "Student registration, examination and scholarship assistance."],
+  ["06", "Job & Vacancy Forms", "Applications", "Online applications for government and private vacancies."],
+  ["07", "Railway Services", "Travel", "Railway ticket booking assistance and related services."],
+  ["08", "Bill Payment", "Payments", "Electricity, mobile and other supported bill payments."],
+  ["09", "Digital & Print Services", "Digital", "Printing, scanning and document preparation."],
+  ["10", "E-Shram Card", "Citizen services", "E-Shram registration and related online assistance."],
+  ["11", "Ayushman Card", "Citizen services", "Ayushman card process and eligibility assistance."],
+  ["12", "PM Kisan", "Citizen services", "PM Kisan registration and related online assistance."],
+  ["13", "Udyam Registration", "Business", "Udyam registration assistance for eligible businesses."],
+  ["14", "Income Certificate", "Certificates", "Online income certificate application assistance."],
+  ["15", "Caste Certificate", "Certificates", "Online caste certificate application assistance."],
+  ["16", "Samagra ID", "Citizen services", "Samagra ID registration, correction and related requests."],
+  ["17", "Banking Assistance", "Payments", "Guidance on available digital banking services."],
 ];
 
 export default function Home() {
   const [search, setSearch] = useState("");
-  const filteredServices = useMemo(() => {
-    const query = search.trim().toLowerCase();
-    return services.filter((service) => !query || [service.title, service.text, service.category].some((value) => value.toLowerCase().includes(query)));
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return services.filter((s) => !q || s.join(" ").toLowerCase().includes(q));
   }, [search]);
 
   return (
-    <main className="v2-home soh-business-home soh-home-refined">
-      <section className="soh-business-hero">
-        <div className="soh-hero-copy">
-          <p className="soh-overline">SHIVAM ONLINE HUB <span>·</span> JAN SUVIDHA KENDRA</p>
-          <h1>Online work,<br /><em>made simpler.</em></h1>
-          <p className="soh-hero-lead">Need help with an online form, certificate, registration or digital service? Visit or contact our service centre in Pondi.</p>
-          <div className="soh-hero-links">
-            <Link href="/services" className="soh-primary-link">Browse services <span aria-hidden="true">→</span></Link>
-            <Link href="/contact" className="soh-secondary-link">Talk to the centre</Link>
-          </div>
-          <div className="soh-business-facts">
-            <div><strong>17</strong><span>Service categories</span></div>
-            <div><strong>Pondi</strong><span>Our location</span></div>
-            <div><strong>9 AM–10 PM</strong><span>Working hours</span></div>
-          </div>
-        </div>
-        <aside className="soh-hero-identity">
-          <div className="soh-identity-heading"><span className="soh-identity-mark" aria-hidden="true">SOH</span><div><strong>Shivam Online Hub</strong><small>Jan Suvidha Kendra</small></div></div>
-          <div className="soh-identity-rule" />
-          <p className="soh-overline">VISIT OR GET IN TOUCH</p>
-          <h2>Local assistance<br />for everyday online work.</h2>
-          <p>Ask us about the service you need, the documents to bring and the next steps.</p>
-          <dl className="soh-identity-meta">
-            <div><dt>Address</dt><dd>Gram Post Pondi, Block Majhauli, District Sidhi</dd></div>
-            <div><dt>Hours</dt><dd>9:00 AM – 10:00 PM</dd></div>
-            <div><dt>Phone / WhatsApp</dt><dd>+91 90985 69757</dd></div>
-          </dl>
-          <Link href="/contact" className="soh-identity-contact">Contact details and enquiry <span aria-hidden="true">→</span></Link>
-        </aside>
+    <main className="portal-home">
+      <div className="portal-alert"><strong>PUBLIC NOTICE</strong><span>Service availability, required documents and applicable charges may vary. Please confirm before proceeding.</span><Link href="/contact">Enquire here</Link></div>
+
+      <section className="portal-welcome">
+        <div className="portal-breadcrumb"><Link href="/">Home</Link><span>/</span><span>Citizen Services</span></div>
+        <p className="portal-kicker">SHIVAM ONLINE HUB · JAN SUVIDHA KENDRA</p>
+        <h1>Citizen Service Information Portal</h1>
+        <p className="portal-intro">Find information about online applications, certificates and digital assistance available through our local service centre in Pondi, Sidhi.</p>
+        <div className="portal-welcome-actions"><Link href="#service-directory" className="portal-btn-primary">Explore services</Link><Link href="/contact" className="portal-btn-secondary">Contact service centre</Link></div>
       </section>
 
-      <section className="soh-process" aria-label="How to get assistance">
-        <div><span>01</span><p><strong>Find your service</strong><small>Search or browse the list.</small></p></div>
-        <div><span>02</span><p><strong>Check what is needed</strong><small>Ask about documents and charges.</small></p></div>
-        <div><span>03</span><p><strong>Get in touch</strong><small>Call, WhatsApp or send an enquiry.</small></p></div>
+      <section className="portal-info-strip" aria-label="Service centre information">
+        <div><span>LOCATION</span><strong>Gram Post Pondi, Block Majhauli, District Sidhi</strong></div>
+        <div><span>WORKING HOURS</span><strong>9:00 AM – 10:00 PM</strong></div>
+        <div><span>CONTACT</span><strong><a href="tel:+919098569757">+91 90985 69757</a></strong></div>
       </section>
 
-      <section className="soh-directory">
-        <div className="soh-directory-heading">
-          <div><p className="soh-overline">SERVICE DIRECTORY</p><h2>How can we help?</h2><p>Search the services below. Choose one to send an enquiry about it.</p></div>
-          <Link href="/services" className="soh-directory-all">View all services <span aria-hidden="true">→</span></Link>
+      <section className="portal-section" id="service-directory">
+        <div className="portal-section-heading"><div><p className="portal-kicker">SERVICE DIRECTORY</p><h2>Services available for enquiry</h2><p>Select a service to view the enquiry option. Availability is confirmed individually.</p></div><span className="portal-count">17 SERVICE CATEGORIES</span></div>
+        <label className="portal-search"><span>Search services</span><input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Enter service name or keyword" /><span className="portal-search-hint">Search</span></label>
+        <div className="portal-service-table">
+          {filtered.map(([number, title, category, description]) => <div className="portal-service-row" key={number}>
+            <span className="portal-service-number">{number}</span><div className="portal-service-main"><strong>{title}</strong><small>{description}</small></div><span className="portal-service-category">{category}</span><Link href={`/contact?service=${encodeURIComponent(title)}`} aria-label={`Enquire about ${title}`}>Enquire <span aria-hidden="true">›</span></Link>
+          </div>)}
+          {filtered.length === 0 && <p className="portal-empty">No matching service found. Try another keyword or contact the centre.</p>}
         </div>
-        <label className="soh-search"><span>Find a service</span><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="For example, PAN, certificate, form..." aria-label="Search services" />{search && <button type="button" onClick={() => setSearch("")}>Clear</button>}</label>
-        <div className="soh-service-list">
-          {filteredServices.map((service) => <Link href={`/contact?service=${encodeURIComponent(service.title)}`} className="soh-service-row" key={service.title}>
-            <span className="soh-service-code">{service.code}</span>
-            <span className="soh-service-info"><strong>{service.title}</strong><small>{service.text}</small></span>
-            <span className="soh-service-type">{service.category}</span><span className="soh-service-arrow" aria-hidden="true">→</span>
-          </Link>)}
-        </div>
-        {filteredServices.length === 0 && <p className="soh-no-results">No matching service found. Try another word or <Link href="/contact">contact us</Link>.</p>}
+        <div className="portal-more-link"><Link href="/services">View service details and information <span>→</span></Link></div>
       </section>
 
-      <div className="v2-updates-wrap"><UpdatesSection /></div>
-
-      <section className="soh-help-section" aria-labelledby="soh-help-title">
-        <div className="soh-help-heading"><p className="soh-overline">BEFORE YOU VISIT</p><h2 id="soh-help-title">A little preparation helps</h2><p>Every service can have different requirements. These quick checks can help avoid an unnecessary trip.</p></div>
-        <div className="soh-help-grid">
-          <article><span>01</span><h3>Check your documents</h3><p>Ask us which documents or details are needed for the service you want.</p></article>
-          <article><span>02</span><h3>Confirm the charges</h3><p>Ask about applicable service and portal charges before work begins.</p></article>
-          <article><span>03</span><h3>Keep your details safe</h3><p>Never share your password, OTP, PIN or banking credentials with anyone.</p></article>
-        </div>
-        <div className="soh-faq">
-          <div><p className="soh-overline">COMMON QUESTIONS</p><h2>Before you get started</h2></div>
-          <details><summary>How do I ask about a service?</summary><p>Choose a service from the list or open the Contact page. You can also call or WhatsApp the service centre.</p></details>
-          <details><summary>What are the working hours?</summary><p>The service centre's working hours are 9:00 AM to 10:00 PM.</p></details>
-          <details><summary>Can you guarantee approval of an application?</summary><p>No. Applications are reviewed and decided by the relevant department or authority. We can assist with the application process.</p></details>
+      <section className="portal-guidance">
+        <div className="portal-section-heading"><div><p className="portal-kicker">BEFORE YOU APPLY</p><h2>Important information</h2></div></div>
+        <div className="portal-guidance-grid">
+          <article><span>01</span><h3>Check required documents</h3><p>Document requirements differ by service. Contact the centre to confirm what you should bring.</p></article>
+          <article><span>02</span><h3>Confirm charges</h3><p>Ask about applicable service or portal charges before requesting work to begin.</p></article>
+          <article><span>03</span><h3>Protect personal information</h3><p>Never share your OTP, password, PIN or banking credentials. Enter sensitive details yourself where required.</p></article>
         </div>
       </section>
 
-      <section className="soh-contact-band"><div><p className="soh-overline">NEED A HAND?</p><h2>Tell us what you need help with.</h2><p>We’ll help you understand the available service and what to check next.</p></div><Link href="/contact">Contact the service centre <span aria-hidden="true">→</span></Link></section>
+      <div className="portal-updates"><UpdatesSection /></div>
+
+      <section className="portal-disclaimer"><strong>Important:</strong> Shivam Online Hub is an independently operated local service centre. This website is for service information and enquiries; it is not a government website. Application decisions and approvals are made only by the relevant department or authority.</section>
+
+      <section className="portal-contact-callout"><div><p className="portal-kicker">NEED ASSISTANCE?</p><h2>Contact the service centre</h2><p>For service availability, documents or an enquiry, reach us by phone or WhatsApp.</p></div><div><a href="tel:+919098569757">Call: 9098569757</a><Link href="/contact">Contact details →</Link></div></section>
     </main>
   );
 }
