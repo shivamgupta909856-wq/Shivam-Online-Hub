@@ -10,56 +10,26 @@ export default function Navbar() {
   const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
-    const savedTheme = window.localStorage.getItem("soh-theme");
-    const nextTheme: Theme = savedTheme === "dark" ? "dark" : "light";
-    setTheme(nextTheme);
-    document.documentElement.dataset.theme = nextTheme;
+    const saved = window.localStorage.getItem("soh-theme");
+    const next: Theme = saved === "dark" ? "dark" : "light";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
   }, []);
+
+  const toggleTheme = () => {
+    const next: Theme = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    window.localStorage.setItem("soh-theme", next);
+  };
 
   const closeMenu = () => setMenuOpen(false);
 
-  const toggleTheme = () => {
-    const nextTheme: Theme = theme === "light" ? "dark" : "light";
-    setTheme(nextTheme);
-    document.documentElement.dataset.theme = nextTheme;
-    window.localStorage.setItem("soh-theme", nextTheme);
-  };
-
   return (
-    <nav className="navbar v2-navbar">
-      <div className="navbar-inner v2-navbar-inner">
-        <Link href="/" className="navbar-logo v2-navbar-logo" onClick={closeMenu}>
-          <img src="/shivam-online-hub-logo.svg" alt="Shivam Online Hub" />
-          <div className="navbar-brand">
-            <strong>Shivam <span>Online Hub</span></strong>
-            <small>Jan Suvidha Kendra</small>
-          </div>
-        </Link>
-
-        <div className="navbar-menu v2-navbar-menu">
-          <Link href="/" onClick={closeMenu}>Home</Link>
-          <Link href="/services" onClick={closeMenu}>Services</Link>
-          <Link href="/about" onClick={closeMenu}>About</Link>
-          <Link href="/contact" onClick={closeMenu}>Contact</Link>
-        </div>
-
-        <div className="v2-navbar-actions">
-          <button type="button" className="v2-theme-toggle" onClick={toggleTheme} aria-label={theme === "light" ? "Switch to dark theme" : "Switch to light theme"} title={theme === "light" ? "Switch to dark theme" : "Switch to light theme"}>
-            <span aria-hidden="true">{theme === "light" ? "Dark mode" : "Light mode"}</span>
-          </button>
-          <button type="button" className={`navbar-toggle ${menuOpen ? "active" : ""}`} onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation menu" aria-expanded={menuOpen}>
-            <span /><span /><span />
-          </button>
-        </div>
-      </div>
-
-      <div className={`mobile-menu ${menuOpen ? "open" : ""} v2-mobile-menu`}>
-        <Link href="/" onClick={closeMenu}>Home</Link>
-        <Link href="/services" onClick={closeMenu}>Services</Link>
-        <Link href="/about" onClick={closeMenu}>About</Link>
-        <Link href="/contact" onClick={closeMenu}>Contact</Link>
-        <button type="button" className="v2-mobile-theme" onClick={toggleTheme}>{theme === "light" ? "Switch to dark theme" : "Switch to light theme"}</button>
-      </div>
-    </nav>
+    <header className="portal-header">
+      <div className="portal-topbar"><div><span>SHIVAM ONLINE HUB</span><span className="portal-topbar-separator">|</span><span>JAN SUVIDHA KENDRA</span></div><div><a href="tel:+919098569757">Helpline: 9098569757</a><button type="button" onClick={toggleTheme}>{theme === "light" ? "Dark theme" : "Light theme"}</button></div></div>
+      <div className="portal-brandbar"><Link href="/" className="portal-brand" onClick={closeMenu}><span className="portal-brand-mark">SOH</span><span><strong>Shivam Online Hub</strong><small>Citizen Service Information Portal</small></span></Link><div className="portal-brand-location">Gram Post Pondi · District Sidhi, Madhya Pradesh</div><button type="button" className="portal-menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle menu">Menu</button></div>
+      <nav className={`portal-nav ${menuOpen ? "is-open" : ""}`} aria-label="Main navigation"><div><Link href="/" onClick={closeMenu}>Home</Link><Link href="/services" onClick={closeMenu}>Service Directory</Link><Link href="/about" onClick={closeMenu}>About the Centre</Link><Link href="/contact" onClick={closeMenu}>Contact</Link></div></nav>
+    </header>
   );
 }
