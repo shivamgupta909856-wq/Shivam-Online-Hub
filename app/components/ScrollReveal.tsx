@@ -8,6 +8,17 @@ export default function ScrollReveal() {
     if (reduceMotion) return;
 
     const targets = document.querySelectorAll<HTMLElement>([
+      ".dl-hero-copy",
+      ".dl-hero-visual",
+      ".dl-facts",
+      ".dl-section-head",
+      ".dl-category-card",
+      ".dl-how-section",
+      ".dl-steps article",
+      ".dl-updates-section",
+      ".dl-faq-section",
+      ".dl-help-banner",
+      ".dl-disclaimer",
       ".v2-quick-strip",
       ".v2-section-heading",
       ".v2-service-search",
